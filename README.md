@@ -12,7 +12,7 @@
   <a href="https://drive.google.com/file/d/17WZSdia8nSppIF4iLty3egXvXF4ujDk9/view?usp=sharing"><img height="40" src="./assets/btn-file-text.svg" alt="Résumé"></a>
   <a href="https://www.linkedin.com/in/aryannnnverma/"><img height="40" src="./assets/btn-linkedin-icon.svg" alt="LinkedIn"></a>
   <a href="mailto:aryannverse@gmail.com"><img height="40" src="./assets/btn-mail.svg" alt="Email"></a>
-  <a href="https://aryannverse.vercel.app/work"><img height="40" src="./assets/btn-layers.svg" alt="Projects"></a>
+  <a href="https://github.com/aryannverse?tab=repositories"><img height="40" src="./assets/btn-layers.svg" alt="Projects"></a>
 </p>
 
 <p align="center">

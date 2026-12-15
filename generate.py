@@ -326,7 +326,7 @@ def contact():
 
 
 panel('hero',hero,site)
-buttons([('globe','Portfolio',site),('file-text','Résumé',resume),('linkedin-icon','LinkedIn',linkedin),('mail','Email',mail),('layers','Projects',site+'/work')])
+buttons([('globe','Portfolio',site),('file-text','Résumé',resume),('linkedin-icon','LinkedIn',linkedin),('mail','Email',mail),('layers','Projects',gh+'?tab=repositories')])
 panel('banner',banner,site)
 panel('experience',experience,site+'/#experience')
 panel('stack',stack)
