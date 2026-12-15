@@ -170,26 +170,6 @@ def banner():
     return y+8
 
 
-def impact():
-    heading('Impact','chart-no-axes-combined')
-    cols=2 if mobile else 4
-    width=(w-2*p-16*(cols-1))//cols
-    for i,(key,num,copy) in enumerate([
-        ('timer','50 → 18','minutes to find a root cause at Ericsson'),
-        ('workflow','10','production agents at Azalio'),
-        ('users','1,500+','members at IEEE CS MUJ'),
-        ('microscope','24,000','generations in my clinical safety study')]):
-        x,y=p+i%cols*(width+16),94+i//cols*190
-        c=[accent,red,rose,accent][i]
-        rect(x,y,width,174,card)
-        icon(key,x+width-48,y+23,28,c,'bounce',i)
-        txt(x+16,y+51,num,36,c,'Georgia')
-        body(x+16,y+85,copy,width-29,19)
-        rect(x+16,y+155,width-32,4,line,2)
-        rect(x+16,y+155,width-32,4,c,2,f'class="meter" style="animation-delay:-{i}s"')
-    return y+205
-
-
 def experience():
     heading('Experience & leadership','route')
     rows=[
@@ -327,7 +307,7 @@ def work():
         y+=rh+16
     rect(p,y,w-2*p,62,accent,31)
     icon('gallery-horizontal',p+25,y+16,30,bg)
-    txt(w/2,y+40,'Browse all 22 projects',25,bg,attr=center+' '+bold)
+    txt(w/2,y+40,'Browse all repositories',25,bg,attr=center+' '+bold)
     icon('arrow-up-right',w-p-55,y+16,30,bg,'glide')
     return y+92
 
@@ -348,10 +328,9 @@ def contact():
 panel('hero',hero,site)
 buttons([('globe','Portfolio',site),('file-text','Résumé',resume),('linkedin-icon','LinkedIn',linkedin),('mail','Email',mail),('layers','Projects',site+'/work')])
 panel('banner',banner,site)
-panel('impact',impact)
 panel('experience',experience,site+'/#experience')
 panel('stack',stack)
-panel('work',work,site+'/work')
+panel('work',work,gh+'?tab=repositories')
 buttons([(key,label,gh+'/'+repo) for key,label,repo in [
     ('network','Veritas','Veritas'),('shield-check','Guardrails','LLMOps-Guardrails-Gateway'),
     ('microscope','Research','slm-clinical-safety-quantization'),('git-branch','GitLab MCP','Custom-GitLab-MCP'),

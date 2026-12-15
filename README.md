@@ -25,13 +25,6 @@
 </p>
 
 <p align="center">
-<picture>
-  <source media="(min-width: 700px)" srcset="https://raw.githubusercontent.com/aryannverse/aryannverse/main/assets/impact-dark.svg?v=dc7aed8f8a">
-  <img width="100%" src="./assets/impact-m-dark.svg" alt="Impact 50 → 18 minutes to find a root cause at Ericsson 10 production agents at Azalio 1,500+ members at IEEE CS MUJ 24,000 generations in my clinical safety study">
-</picture>
-</p>
-
-<p align="center">
 <a href="https://aryannverse.vercel.app/#experience">
 <picture>
   <source media="(min-width: 700px)" srcset="https://raw.githubusercontent.com/aryannverse/aryannverse/main/assets/experience-dark.svg?v=cef4e02c56">
@@ -48,10 +41,10 @@
 </p>
 
 <p align="center">
-<a href="https://aryannverse.vercel.app/work">
+<a href="https://github.com/aryannverse?tab=repositories">
 <picture>
-  <source media="(min-width: 700px)" srcset="https://raw.githubusercontent.com/aryannverse/aryannverse/main/assets/work-dark.svg?v=ff07a9a2f7">
-  <img width="100%" src="./assets/work-m-dark.svg" alt="Selected projects Veritas Hybrid retrieval Three critics check each answer against the search results. A fourth agent makes the final call. LLMOps Guardrails LLM security A gateway checks prompts for personal data and injection attempts before they reach a model. SLM Clinical Safety ICAIN 2026 I tested how quantization changes rural triage answers across three small language models. GitLab MCP Server Developer tools 218 tools across 20 toolsets, with on-demand loading and three safety tiers. Neural Vol Surface Quantitative finance A neural network forecasts how option volatility varies with strike price and time to expiry. Miraki Product design I designed a way for students to find projects by skill, subject and institution. Browse all 22 projects">
+  <source media="(min-width: 700px)" srcset="https://raw.githubusercontent.com/aryannverse/aryannverse/main/assets/work-dark.svg?v=8b3bb53853">
+  <img width="100%" src="./assets/work-m-dark.svg" alt="Selected projects Veritas Hybrid retrieval Three critics check each answer against the search results. A fourth agent makes the final call. LLMOps Guardrails LLM security A gateway checks prompts for personal data and injection attempts before they reach a model. SLM Clinical Safety ICAIN 2026 I tested how quantization changes rural triage answers across three small language models. GitLab MCP Server Developer tools 218 tools across 20 toolsets, with on-demand loading and three safety tiers. Neural Vol Surface Quantitative finance A neural network forecasts how option volatility varies with strike price and time to expiry. Miraki Product design I designed a way for students to find projects by skill, subject and institution. Browse all repositories">
 </picture>
 </a>
 </p>

@@ -185,6 +185,6 @@
 <g transform="translate(51 1713)"><g class="" style="animation-delay:-0s"><svg width="30" height="30" viewBox="0 0 24 24"><g fill="none" stroke="#1e1e1e" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3v18" />
   <rect width="12" height="18" x="6" y="3" rx="2" />
   <path d="M22 3v18" /></g></svg></g></g>
-<text x="270.0" y="1737" font-family="Arial, sans-serif" font-size="25" fill="#1e1e1e" text-anchor="middle" font-weight="bold">Browse all 22 projects</text>
+<text x="270.0" y="1737" font-family="Arial, sans-serif" font-size="25" fill="#1e1e1e" text-anchor="middle" font-weight="bold">Browse all repositories</text>
 <g transform="translate(459 1713)"><g class="glide" style="animation-delay:-0s"><svg width="30" height="30" viewBox="0 0 24 24"><g fill="none" stroke="#1e1e1e" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10" />
   <path d="M7 17 17 7" /></g></svg></g></g></svg>
