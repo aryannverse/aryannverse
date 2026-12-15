@@ -34,10 +34,17 @@
 <p align="center">
 <a href="https://aryannverse.vercel.app/#experience">
 <picture>
-  <source media="(min-width: 700px)" srcset="https://raw.githubusercontent.com/aryannverse/aryannverse/main/assets/experience-dark.svg?v=1fe4716393">
-  <img width="100%" src="./assets/experience-m-dark.svg" alt="Experience &amp; leadership Aug 2026 – Present Ninebar.ai AI Systems Engineering Intern Building AI systems at Ninebar.ai. Jun – Aug 2026 Ericsson AI &amp; Integrations Intern Built a Llama 3.3 log analysis service for 12 engineers, MCP servers for GitLab, Nexus and SonarQube, and a CI/CD pipeline. Dec 2025 – Mar 2026 Azalio Technologies AI/ML Intern Shipped 10 agents with LangGraph and Gemini. Each client team saved four hours of data entry per week. May 2025 – Apr 2026 IEEE Computer Society MUJ Managing Director Led 150+ volunteers, ran 10+ national events and designed the branding for hackathons, datathons and talks. Dec 2024 – Mar 2025 Hibilter IT Systems ML &amp; UI/UX Intern Increased data throughput by 30%, deployed models on Azure and designed 100+ wireframes and prototypes. Oct 2024 – Apr 2025 StepNex Technologies UI/UX Intern Designed 90+ screens for an education ERP used by 2,000+ people. Onboarding took 25% less time.">
+  <source media="(min-width: 700px)" srcset="https://raw.githubusercontent.com/aryannverse/aryannverse/main/assets/experience-dark.svg?v=cef4e02c56">
+  <img width="100%" src="./assets/experience-m-dark.svg" alt="Experience &amp; leadership Starts June 2027 ZS Incoming Decision Analysis Associate Aug 2026 – Present Ninebar.ai AI Systems Engineering Intern Building AI systems at Ninebar.ai. Jun – Aug 2026 Ericsson AI &amp; Integrations Intern Built a Llama 3.3 log analysis service for 12 engineers, MCP servers for GitLab, Nexus and SonarQube, and a CI/CD pipeline. Dec 2025 – Mar 2026 Azalio Technologies AI/ML Intern Shipped 10 agents with LangGraph and Gemini. Each client team saved four hours of data entry per week. May 2025 – Apr 2026 IEEE Computer Society MUJ Managing Director Led 150+ volunteers, ran 10+ national events and designed the branding for hackathons, datathons and talks. Dec 2024 – Mar 2025 Hibilter IT Systems ML &amp; UI/UX Intern Increased data throughput by 30%, deployed models on Azure and designed 100+ wireframes and prototypes. Oct 2024 – Apr 2025 StepNex Technologies UI/UX Intern Designed 90+ screens for an education ERP used by 2,000+ people. Onboarding took 25% less time.">
 </picture>
 </a>
+</p>
+
+<p align="center">
+<picture>
+  <source media="(min-width: 700px)" srcset="https://raw.githubusercontent.com/aryannverse/aryannverse/main/assets/stack-dark.svg?v=2e10c7f1f0">
+  <img width="100%" src="./assets/stack-m-dark.svg" alt="Technologies &amp; tools Languages Python C C++ SQL JavaScript TypeScript HTML CSS Machine learning PyTorch TensorFlow Keras scikit-learn Hugging Face OpenCV XGBoost NLTK LLMs &amp; agents LangChain LangGraph MCP Claude Code Gemini Ollama Pydantic n8n Data &amp; visualization NumPy pandas Matplotlib Seaborn Jupyter Colab Streamlit Azure ML Web &amp; APIs React Next.js Tailwind Bootstrap Express FastAPI Framer REST Databases &amp; DevOps SQLite DuckDB MySQL MongoDB Docker GitLab CI SonarQube Nexus Development Git GitHub Linux VS Code PyCharm WebStorm IntelliJ Cursor Design &amp; hardware Figma Adobe XD Photoshop Illustrator Blender Canva Arduino Raspberry Pi AI &amp; collaboration Perplexity AI Foundry Notion Jira Discord CNNs Transformers Evaluation">
+</picture>
 </p>
 
 <p align="center">
@@ -64,13 +71,6 @@
 [Leukemia detection](https://github.com/aryannverse/Leukemia-Detection-Using-DenseNet121-CNN) · [BSM option pricing](https://github.com/aryannverse/BSM-Option-Pricing-Model) · [Genesis 5.0](https://aryannverse.vercel.app/work#w-5-21) · [Hackerzstreet 3.0](https://aryannverse.vercel.app/work#w-5-22)
 
 </details>
-
-<p align="center">
-<picture>
-  <source media="(min-width: 700px)" srcset="https://raw.githubusercontent.com/aryannverse/aryannverse/main/assets/stack-dark.svg?v=2e10c7f1f0">
-  <img width="100%" src="./assets/stack-m-dark.svg" alt="Technologies &amp; tools Languages Python C C++ SQL JavaScript TypeScript HTML CSS Machine learning PyTorch TensorFlow Keras scikit-learn Hugging Face OpenCV XGBoost NLTK LLMs &amp; agents LangChain LangGraph MCP Claude Code Gemini Ollama Pydantic n8n Data &amp; visualization NumPy pandas Matplotlib Seaborn Jupyter Colab Streamlit Azure ML Web &amp; APIs React Next.js Tailwind Bootstrap Express FastAPI Framer REST Databases &amp; DevOps SQLite DuckDB MySQL MongoDB Docker GitLab CI SonarQube Nexus Development Git GitHub Linux VS Code PyCharm WebStorm IntelliJ Cursor Design &amp; hardware Figma Adobe XD Photoshop Illustrator Blender Canva Arduino Raspberry Pi AI &amp; collaboration Perplexity AI Foundry Notion Jira Discord CNNs Transformers Evaluation">
-</picture>
-</p>
 
 <p align="center">
 <picture>

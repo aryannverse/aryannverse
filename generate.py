@@ -193,6 +193,7 @@ def impact():
 def experience():
     heading('Experience & leadership','route')
     rows=[
+        ('ZS','Incoming Decision Analysis Associate','Starts June 2027','','chart-no-axes-combined'),
         ('Ninebar.ai','AI Systems Engineering Intern','Aug 2026 – Present','Building AI systems at Ninebar.ai.','cpu'),
         ('Ericsson','AI & Integrations Intern','Jun – Aug 2026','Built a Llama 3.3 log analysis service for 12 engineers, MCP servers for GitLab, Nexus and SonarQube, and a CI/CD pipeline.','radio'),
         ('Azalio Technologies','AI/ML Intern','Dec 2025 – Mar 2026','Shipped 10 agents with LangGraph and Gemini. Each client team saved four hours of data entry per week.','workflow'),
@@ -203,7 +204,7 @@ def experience():
     x=axis+34
     y=96
     for i,(org,role,date,copy,key) in enumerate(rows):
-        c=[red,accent,rose][i%3]
+        c=[rose,red,accent][i%3]
         mid=y+35
         if i==0: first=mid
         else:
@@ -212,7 +213,7 @@ def experience():
         last=mid
         circle(axis,mid,10,bg,f'stroke="{c}" stroke-width="3"')
         circle(axis,mid,4,c)
-        if i==0: circle(axis,mid,7,'none',f'stroke="{red}" stroke-width="3" class="beacon"')
+        if date.endswith("Present"): circle(axis,mid,7,'none',f'stroke="{red}" stroke-width="3" class="beacon"')
         width=w-p-x
         h= (130 if mobile else 97)+29*len(wrap(copy,int((width-40)/(21*.538)),break_long_words=False))
         rect(x,y,width,h,card)
@@ -349,6 +350,7 @@ buttons([('globe','Portfolio',site),('file-text','Résumé',resume),('linkedin-i
 panel('banner',banner,site)
 panel('impact',impact)
 panel('experience',experience,site+'/#experience')
+panel('stack',stack)
 panel('work',work,site+'/work')
 buttons([(key,label,gh+'/'+repo) for key,label,repo in [
     ('network','Veritas','Veritas'),('shield-check','Guardrails','LLMOps-Guardrails-Gateway'),
@@ -363,7 +365,6 @@ md+="""<details>
 </details>
 
 """
-panel('stack',stack)
 panel('approach',lambda:cards('How I work','waypoints',[
     ('database','Explore','I use Python and SQL to check data quality, find patterns and choose features to test.'),
     ('brain-circuit','Model','I train and evaluate models for tasks like classifying blood cell images and translating sign language.'),
