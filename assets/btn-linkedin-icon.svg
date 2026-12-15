@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="178" height="52" viewBox="0 0 178 52"><style>
+@media (prefers-reduced-motion:no-preference){
+.pulse{animation:glow 4s ease-in-out infinite}
+.float{animation:bob 4s ease-in-out infinite}
+.blink{transform-origin:0 12px;animation:blink 6s infinite}
+.glide{animation:glide 3s ease-in-out infinite}
+.orbit{transform-box:fill-box;transform-origin:center;animation:spin 20s linear infinite}
+.track{animation:scroll 34s linear infinite}
+.back{animation:scroll 43s linear infinite reverse}
+.travel{animation:travel 8s ease-in-out infinite}
+.beacon{animation:beacon 2s ease-out infinite}
+.bounce{animation:lift 7s ease-in-out infinite}
+.flow{animation:flow 9s linear infinite}
+.meter{transform-box:fill-box;transform-origin:left;animation:meter 7s ease-in-out infinite}
+}
+@keyframes glow{50%{opacity:.25}}
+@keyframes bob{50%{transform:translateY(-8px)}}
+@keyframes blink{0%,92%,96%,100%{transform:scaleY(1)}94%{transform:scaleY(.08)}}
+@keyframes glide{50%{transform:translate(4px,-4px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes scroll{to{transform:translateX(-1440px)}}
+@keyframes travel{0%{transform:translateY(var(--distance));opacity:0}5%,93%{opacity:1}100%{transform:translateY(0);opacity:0}}
+@keyframes beacon{0%{r:7px;opacity:.8}100%{r:22px;opacity:0}}
+@keyframes lift{0%,16%,100%{transform:translateY(0)}8%{transform:translateY(-6px)}}
+@keyframes flow{to{stroke-dashoffset:-144}}
+@keyframes meter{0%,100%{transform:scaleX(.12)}35%,75%{transform:scaleX(1)}}
+</style><rect x="1" y="1" width="176" height="50" fill="#1e1e1e" rx="25" stroke="#FF555B"/><g transform="translate(17 15)"><g class="bounce" style="animation-delay:-0s"><svg width="22" height="22" viewBox="0 0 256 256"><path fill="#0a66c2" d="M218.123 218.127h-37.931v-59.403c0-14.165-.253-32.4-19.728-32.4c-19.756 0-22.779 15.434-22.779 31.369v60.43h-37.93V95.967h36.413v16.694h.51a39.91 39.91 0 0 1 35.928-19.733c38.445 0 45.533 25.288 45.533 58.186zM56.955 79.27c-12.157.002-22.014-9.852-22.016-22.009s9.851-22.014 22.008-22.016c12.157-.003 22.014 9.851 22.016 22.008A22.013 22.013 0 0 1 56.955 79.27m18.966 138.858H37.95V95.967h37.97zM237.033.018H18.89C8.58-.098.125 8.161-.001 18.471v219.053c.122 10.315 8.576 18.582 18.89 18.474h218.144c10.336.128 18.823-8.139 18.966-18.474V18.454c-.147-10.33-8.635-18.588-18.966-18.453"/></svg></g></g><text x="86" y="32" font-family="Arial, sans-serif" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold">LinkedIn</text><g transform="translate(142 17)"><g class="glide" style="animation-delay:-0s"><svg width="18" height="18" viewBox="0 0 24 24"><g fill="none" stroke="#FF6468" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10" />
+  <path d="M7 17 17 7" /></g></svg></g></g></svg>

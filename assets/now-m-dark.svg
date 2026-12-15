@@ -1,17 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="540" height="653" viewBox="0 0 540 653"><rect width="540" height="653" rx="18" fill="#1E1C19"/><rect x="26" y="36" width="6" height="32" fill="#9DB5FF" rx="3" />
-<text x="46" y="63" font-family="Georgia, serif" font-size="34" fill="#EFEAE3" >Current focus</text>
-<rect x="26" y="94" width="488" height="165" fill="#292723" rx="14" stroke="#403C36"/>
-<text x="47" y="134" font-family="Georgia, serif" font-size="26" fill="#EFEAE3" >Building</text>
-<text x="47" y="168" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >AI applications, log analysis</text>
-<text x="47" y="197" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >platforms, developer tools and brand</text>
-<text x="47" y="226" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >identities.</text>
-<rect x="26" y="275" width="488" height="165" fill="#292723" rx="14" stroke="#403C36"/>
-<text x="47" y="315" font-family="Georgia, serif" font-size="26" fill="#EFEAE3" >Learning</text>
-<text x="47" y="349" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >Backend architecture, distributed</text>
-<text x="47" y="378" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >systems, system design, Nexus and CI/CD</text>
-<text x="47" y="407" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >pipelines.</text>
-<rect x="26" y="456" width="488" height="165" fill="#292723" rx="14" stroke="#403C36"/>
-<text x="47" y="496" font-family="Georgia, serif" font-size="26" fill="#EFEAE3" >Exploring</text>
-<text x="47" y="530" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >Retrieval-augmented generation with</text>
-<text x="47" y="559" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >large language models and event-driven</text>
-<text x="47" y="588" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >systems.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="616" viewBox="0 0 540 616"><style>
+@media (prefers-reduced-motion:no-preference){
+.pulse{animation:glow 4s ease-in-out infinite}
+.float{animation:bob 4s ease-in-out infinite}
+.blink{transform-origin:0 12px;animation:blink 6s infinite}
+.glide{animation:glide 3s ease-in-out infinite}
+.orbit{transform-box:fill-box;transform-origin:center;animation:spin 20s linear infinite}
+.track{animation:scroll 34s linear infinite}
+.back{animation:scroll 43s linear infinite reverse}
+.travel{animation:travel 8s ease-in-out infinite}
+.beacon{animation:beacon 2s ease-out infinite}
+.bounce{animation:lift 7s ease-in-out infinite}
+.flow{animation:flow 9s linear infinite}
+.meter{transform-box:fill-box;transform-origin:left;animation:meter 7s ease-in-out infinite}
+}
+@keyframes glow{50%{opacity:.25}}
+@keyframes bob{50%{transform:translateY(-8px)}}
+@keyframes blink{0%,92%,96%,100%{transform:scaleY(1)}94%{transform:scaleY(.08)}}
+@keyframes glide{50%{transform:translate(4px,-4px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes scroll{to{transform:translateX(-1440px)}}
+@keyframes travel{0%{transform:translateY(var(--distance));opacity:0}5%,93%{opacity:1}100%{transform:translateY(0);opacity:0}}
+@keyframes beacon{0%{r:7px;opacity:.8}100%{r:22px;opacity:0}}
+@keyframes lift{0%,16%,100%{transform:translateY(0)}8%{transform:translateY(-6px)}}
+@keyframes flow{to{stroke-dashoffset:-144}}
+@keyframes meter{0%,100%{transform:scaleX(.12)}35%,75%{transform:scaleX(1)}}
+</style><rect width="540" height="616" rx="18" fill="#1e1e1e"/><g transform="translate(26 32)"><g class="orbit" style="animation-delay:-0s"><svg width="34" height="34" viewBox="0 0 24 24"><g fill="none" stroke="#FF6468" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20.341 6.484A10 10 0 0 1 10.266 21.85" />
+  <path d="M3.659 17.516A10 10 0 0 1 13.74 2.152" />
+  <circle cx="12" cy="12" r="3" />
+  <circle cx="19" cy="5" r="2" />
+  <circle cx="5" cy="19" r="2" /></g></svg></g></g>
+<text x="76" y="61" font-family="Georgia, serif" font-size="32" fill="#F7F7F7" >Current focus</text>
+<rect x="26" y="94" width="488" height="143" fill="#282828" rx="14" stroke="#404040"/>
+<g transform="translate(47 114)"><g class="bounce" style="animation-delay:-0s"><svg width="31" height="31" viewBox="0 0 24 24"><g fill="none" stroke="#FF6468" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect width="8" height="8" x="3" y="3" rx="2" />
+  <path d="M7 11v4a2 2 0 0 0 2 2h4" />
+  <rect width="8" height="8" x="13" y="13" rx="2" /></g></svg></g></g>
+<text x="91" y="139" font-family="Georgia, serif" font-size="26" fill="#F7F7F7" >Building</text>
+<text x="47" y="175" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >AI agents, log analysis platforms and</text>
+<text x="47" y="204" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >developer tools.</text>
+<rect x="26" y="253" width="488" height="143" fill="#282828" rx="14" stroke="#404040"/>
+<g transform="translate(47 273)"><g class="bounce" style="animation-delay:-1s"><svg width="31" height="31" viewBox="0 0 24 24"><g fill="none" stroke="#FF555B" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" />
+  <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" />
+  <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" /></g></svg></g></g>
+<text x="91" y="298" font-family="Georgia, serif" font-size="26" fill="#F7F7F7" >Learning</text>
+<text x="47" y="334" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >Distributed systems, backend</text>
+<text x="47" y="363" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >architecture and CI/CD with Nexus.</text>
+<rect x="26" y="412" width="488" height="172" fill="#282828" rx="14" stroke="#404040"/>
+<g transform="translate(47 432)"><g class="bounce" style="animation-delay:-2s"><svg width="31" height="31" viewBox="0 0 24 24"><g fill="none" stroke="#FF8787" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z" />
+  <circle cx="12" cy="13" r="3" /></g></svg></g></g>
+<text x="91" y="457" font-family="Georgia, serif" font-size="26" fill="#F7F7F7" >Off the clock</text>
+<text x="47" y="493" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >Photography, playlists and brand</text>
+<text x="47" y="522" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >identities like Genesis 5.0 and</text>
+<text x="47" y="551" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >Hackerzstreet 3.0.</text></svg>

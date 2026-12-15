@@ -1,22 +1,122 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="472" viewBox="0 0 1200 472"><rect width="1200" height="472" rx="18" fill="#1E1C19"/><rect x="46" y="36" width="6" height="32" fill="#9DB5FF" rx="3" />
-<text x="66" y="63" font-family="Georgia, serif" font-size="34" fill="#EFEAE3" >Experience &amp; leadership</text>
-<rect x="46" y="94" width="546" height="165" fill="#292723" rx="14" stroke="#403C36"/>
-<text x="67" y="134" font-family="Georgia, serif" font-size="26" fill="#EFEAE3" >Azalio Technology</text>
-<text x="67" y="168" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >AI/ML Intern  ·  From Dec 2025. I build</text>
-<text x="67" y="197" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >agents with LangChain and LangGraph and</text>
-<text x="67" y="226" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >develop custom MCP servers.</text>
-<rect x="608" y="94" width="546" height="165" fill="#292723" rx="14" stroke="#403C36"/>
-<text x="629" y="134" font-family="Georgia, serif" font-size="26" fill="#EFEAE3" >IEEE Computer Society MUJ</text>
-<text x="629" y="168" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >Managing Director  ·  From May 2025. I led</text>
-<text x="629" y="197" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >committees of 60+ and 90+ students and</text>
-<text x="629" y="226" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >directed branding for technical events.</text>
-<rect x="46" y="275" width="546" height="165" fill="#292723" rx="14" stroke="#403C36"/>
-<text x="67" y="315" font-family="Georgia, serif" font-size="26" fill="#EFEAE3" >Hibilter IT Systems</text>
-<text x="67" y="349" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >ML &amp; UI/UX Intern  ·  Dec 2024 – Mar 2025. I</text>
-<text x="67" y="378" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >deployed models on Azure with 95% uptime and</text>
-<text x="67" y="407" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >created 100+ wireframes and prototypes.</text>
-<rect x="608" y="275" width="546" height="165" fill="#292723" rx="14" stroke="#403C36"/>
-<text x="629" y="315" font-family="Georgia, serif" font-size="26" fill="#EFEAE3" >StepNex Technologies</text>
-<text x="629" y="349" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >UI/UX Intern  ·  Oct 2024 – Apr 2025. I</text>
-<text x="629" y="378" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >compared 20+ interfaces and designed 90+</text>
-<text x="629" y="407" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >screens for an education ERP.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1108" viewBox="0 0 1200 1108"><style>
+@media (prefers-reduced-motion:no-preference){
+.pulse{animation:glow 4s ease-in-out infinite}
+.float{animation:bob 4s ease-in-out infinite}
+.blink{transform-origin:0 12px;animation:blink 6s infinite}
+.glide{animation:glide 3s ease-in-out infinite}
+.orbit{transform-box:fill-box;transform-origin:center;animation:spin 20s linear infinite}
+.track{animation:scroll 34s linear infinite}
+.back{animation:scroll 43s linear infinite reverse}
+.travel{animation:travel 8s ease-in-out infinite}
+.beacon{animation:beacon 2s ease-out infinite}
+.bounce{animation:lift 7s ease-in-out infinite}
+.flow{animation:flow 9s linear infinite}
+.meter{transform-box:fill-box;transform-origin:left;animation:meter 7s ease-in-out infinite}
+}
+@keyframes glow{50%{opacity:.25}}
+@keyframes bob{50%{transform:translateY(-8px)}}
+@keyframes blink{0%,92%,96%,100%{transform:scaleY(1)}94%{transform:scaleY(.08)}}
+@keyframes glide{50%{transform:translate(4px,-4px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes scroll{to{transform:translateX(-1440px)}}
+@keyframes travel{0%{transform:translateY(var(--distance));opacity:0}5%,93%{opacity:1}100%{transform:translateY(0);opacity:0}}
+@keyframes beacon{0%{r:7px;opacity:.8}100%{r:22px;opacity:0}}
+@keyframes lift{0%,16%,100%{transform:translateY(0)}8%{transform:translateY(-6px)}}
+@keyframes flow{to{stroke-dashoffset:-144}}
+@keyframes meter{0%,100%{transform:scaleX(.12)}35%,75%{transform:scaleX(1)}}
+</style><rect width="1200" height="1108" rx="18" fill="#1e1e1e"/><g transform="translate(46 32)"><g class="bounce" style="animation-delay:-0s"><svg width="34" height="34" viewBox="0 0 24 24"><g fill="none" stroke="#FF6468" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5h8.5a1 1 0 0 1 0 7h-11a1 1 0 0 0 0 7H15" />
+  <circle cx="18" cy="19" r="3" />
+  <circle cx="6" cy="5" r="3" /></g></svg></g></g>
+<text x="96" y="61" font-family="Georgia, serif" font-size="36" fill="#F7F7F7" >Experience &amp; leadership</text>
+<circle cx="305" cy="131" r="10" fill="#1e1e1e" stroke="#FF555B" stroke-width="3"/>
+<circle cx="305" cy="131" r="4" fill="#FF555B" />
+<circle cx="305" cy="131" r="7" fill="none" stroke="#FF555B" stroke-width="3" class="beacon"/>
+<rect x="339" y="96" width="815" height="126" fill="#282828" rx="15" />
+<text x="46" y="138" font-family="Arial, sans-serif" font-size="20" fill="#FF555B" font-weight="bold">Aug 2026 – Present</text>
+<g transform="translate(1092 116)"><g class="bounce" style="animation-delay:-0s"><svg width="36" height="36" viewBox="0 0 24 24"><g fill="none" stroke="#FF555B" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20v2" />
+  <path d="M12 2v2" />
+  <path d="M17 20v2" />
+  <path d="M17 2v2" />
+  <path d="M2 12h2" />
+  <path d="M2 17h2" />
+  <path d="M2 7h2" />
+  <path d="M20 12h2" />
+  <path d="M20 17h2" />
+  <path d="M20 7h2" />
+  <path d="M7 20v2" />
+  <path d="M7 2v2" />
+  <rect x="4" y="4" width="16" height="16" rx="2" />
+  <rect x="8" y="8" width="8" height="8" rx="1" /></g></svg></g></g>
+<text x="359" y="133" font-family="Georgia, serif" font-size="30" fill="#F7F7F7" >Ninebar.ai</text>
+<text x="359" y="164" font-family="Arial, sans-serif" font-size="21" fill="#FF555B" >AI Systems Engineering Intern</text>
+<text x="359" y="197" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >Building AI systems at Ninebar.ai.</text>
+<rect x="304" y="131" width="2" height="142" fill="#404040" rx="0" />
+<path d="M305 273 V131" stroke="#FF6468" stroke-width="2" stroke-dasharray="4 12" class="flow"/>
+<circle cx="305" cy="273" r="10" fill="#1e1e1e" stroke="#FF6468" stroke-width="3"/>
+<circle cx="305" cy="273" r="4" fill="#FF6468" />
+<rect x="339" y="238" width="815" height="155" fill="#282828" rx="15" />
+<text x="46" y="280" font-family="Arial, sans-serif" font-size="20" fill="#FF6468" font-weight="bold">Jun – Aug 2026</text>
+<g transform="translate(1092 258)"><g class="bounce" style="animation-delay:-1s"><svg width="36" height="36" viewBox="0 0 24 24"><g fill="none" stroke="#FF6468" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M16.247 7.761a6 6 0 0 1 0 8.478" />
+  <path d="M19.075 4.933a10 10 0 0 1 0 14.134" />
+  <path d="M4.925 19.067a10 10 0 0 1 0-14.134" />
+  <path d="M7.753 16.239a6 6 0 0 1 0-8.478" />
+  <circle cx="12" cy="12" r="2" /></g></svg></g></g>
+<text x="359" y="275" font-family="Georgia, serif" font-size="30" fill="#F7F7F7" >Ericsson</text>
+<text x="359" y="306" font-family="Arial, sans-serif" font-size="21" fill="#FF6468" >AI &amp; Integrations Intern</text>
+<text x="359" y="339" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >Built a Llama 3.3 log analysis service for 12 engineers, MCP servers</text>
+<text x="359" y="368" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >for GitLab, Nexus and SonarQube, and a CI/CD pipeline.</text>
+<rect x="304" y="273" width="2" height="171" fill="#404040" rx="0" />
+<path d="M305 444 V273" stroke="#FF6468" stroke-width="2" stroke-dasharray="4 12" class="flow"/>
+<circle cx="305" cy="444" r="10" fill="#1e1e1e" stroke="#FF8787" stroke-width="3"/>
+<circle cx="305" cy="444" r="4" fill="#FF8787" />
+<rect x="339" y="409" width="815" height="155" fill="#282828" rx="15" />
+<text x="46" y="451" font-family="Arial, sans-serif" font-size="20" fill="#FF8787" font-weight="bold">Dec 2025 – Mar 2026</text>
+<g transform="translate(1092 429)"><g class="bounce" style="animation-delay:-2s"><svg width="36" height="36" viewBox="0 0 24 24"><g fill="none" stroke="#FF8787" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect width="8" height="8" x="3" y="3" rx="2" />
+  <path d="M7 11v4a2 2 0 0 0 2 2h4" />
+  <rect width="8" height="8" x="13" y="13" rx="2" /></g></svg></g></g>
+<text x="359" y="446" font-family="Georgia, serif" font-size="30" fill="#F7F7F7" >Azalio Technologies</text>
+<text x="359" y="477" font-family="Arial, sans-serif" font-size="21" fill="#FF8787" >AI/ML Intern</text>
+<text x="359" y="510" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >Shipped 10 agents with LangGraph and Gemini. Each client team saved</text>
+<text x="359" y="539" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >four hours of data entry per week.</text>
+<rect x="304" y="444" width="2" height="171" fill="#404040" rx="0" />
+<path d="M305 615 V444" stroke="#FF6468" stroke-width="2" stroke-dasharray="4 12" class="flow"/>
+<circle cx="305" cy="615" r="10" fill="#1e1e1e" stroke="#FF555B" stroke-width="3"/>
+<circle cx="305" cy="615" r="4" fill="#FF555B" />
+<rect x="339" y="580" width="815" height="155" fill="#282828" rx="15" />
+<text x="46" y="622" font-family="Arial, sans-serif" font-size="20" fill="#FF555B" font-weight="bold">May 2025 – Apr 2026</text>
+<g transform="translate(1092 600)"><g class="bounce" style="animation-delay:-3s"><svg width="36" height="36" viewBox="0 0 24 24"><g fill="none" stroke="#FF555B" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+  <path d="M16 3.128a4 4 0 0 1 0 7.744" />
+  <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+  <circle cx="9" cy="7" r="4" /></g></svg></g></g>
+<text x="359" y="617" font-family="Georgia, serif" font-size="30" fill="#F7F7F7" >IEEE Computer Society MUJ</text>
+<text x="359" y="648" font-family="Arial, sans-serif" font-size="21" fill="#FF555B" >Managing Director</text>
+<text x="359" y="681" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >Led 150+ volunteers, ran 10+ national events and designed the</text>
+<text x="359" y="710" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >branding for hackathons, datathons and talks.</text>
+<rect x="304" y="615" width="2" height="171" fill="#404040" rx="0" />
+<path d="M305 786 V615" stroke="#FF6468" stroke-width="2" stroke-dasharray="4 12" class="flow"/>
+<circle cx="305" cy="786" r="10" fill="#1e1e1e" stroke="#FF6468" stroke-width="3"/>
+<circle cx="305" cy="786" r="4" fill="#FF6468" />
+<rect x="339" y="751" width="815" height="155" fill="#282828" rx="15" />
+<text x="46" y="793" font-family="Arial, sans-serif" font-size="20" fill="#FF6468" font-weight="bold">Dec 2024 – Mar 2025</text>
+<g transform="translate(1092 771)"><g class="bounce" style="animation-delay:-4s"><svg width="36" height="36" viewBox="0 0 24 24"><g fill="none" stroke="#FF6468" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3" />
+  <path d="M3 5v14a9 3 0 0 0 18 0V5" />
+  <path d="M3 12a9 3 0 0 0 18 0" /></g></svg></g></g>
+<text x="359" y="788" font-family="Georgia, serif" font-size="30" fill="#F7F7F7" >Hibilter IT Systems</text>
+<text x="359" y="819" font-family="Arial, sans-serif" font-size="21" fill="#FF6468" >ML &amp; UI/UX Intern</text>
+<text x="359" y="852" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >Increased data throughput by 30%, deployed models on Azure and</text>
+<text x="359" y="881" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >designed 100+ wireframes and prototypes.</text>
+<rect x="304" y="786" width="2" height="171" fill="#404040" rx="0" />
+<path d="M305 957 V786" stroke="#FF6468" stroke-width="2" stroke-dasharray="4 12" class="flow"/>
+<circle cx="305" cy="957" r="10" fill="#1e1e1e" stroke="#FF8787" stroke-width="3"/>
+<circle cx="305" cy="957" r="4" fill="#FF8787" />
+<rect x="339" y="922" width="815" height="155" fill="#282828" rx="15" />
+<text x="46" y="964" font-family="Arial, sans-serif" font-size="20" fill="#FF8787" font-weight="bold">Oct 2024 – Apr 2025</text>
+<g transform="translate(1092 942)"><g class="bounce" style="animation-delay:-5s"><svg width="36" height="36" viewBox="0 0 24 24"><g fill="none" stroke="#FF8787" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m18 13-.654-4.736a4 4 0 0 0-2.756-3.266l-9.163-2.9a2 2 0 0 0-2.017.493l-.82.819a2 2 0 0 0-.492 2.017l2.9 9.163a4 4 0 0 0 3.266 2.756L13 18" />
+  <path d="M18.648 12.352a1.205 1.205 0 0 1 1.704 0l1.296 1.296a1.205 1.205 0 0 1 0 1.704l-6.296 6.296a1.205 1.205 0 0 1-1.704 0l-1.296-1.296a1.205 1.205 0 0 1 0-1.704z" />
+  <path d="m3 3 6.586 6.586" />
+  <circle cx="11" cy="11" r="2" /></g></svg></g></g>
+<text x="359" y="959" font-family="Georgia, serif" font-size="30" fill="#F7F7F7" >StepNex Technologies</text>
+<text x="359" y="990" font-family="Arial, sans-serif" font-size="21" fill="#FF8787" >UI/UX Intern</text>
+<text x="359" y="1023" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >Designed 90+ screens for an education ERP used by 2,000+ people.</text>
+<text x="359" y="1052" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >Onboarding took 25% less time.</text>
+<circle cx="305" cy="131" r="6" fill="#F7F7F7" class="travel" style="--distance:826px"/></svg>

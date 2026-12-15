@@ -1,30 +1,189 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="653" viewBox="0 0 1200 653"><rect width="1200" height="653" rx="18" fill="#1E1C19"/><rect x="46" y="36" width="6" height="32" fill="#9DB5FF" rx="3" />
-<text x="66" y="63" font-family="Georgia, serif" font-size="34" fill="#EFEAE3" >Selected work</text>
-<rect x="46" y="94" width="546" height="194" fill="#292723" rx="14" stroke="#403C36"/>
-<text x="67" y="134" font-family="Georgia, serif" font-size="26" fill="#EFEAE3" >Leukemia detection</text>
-<text x="67" y="168" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >I trained an EfficientNetB3 classifier on</text>
-<text x="67" y="197" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >C-NMC microscopy images to distinguish</text>
-<text x="67" y="226" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >healthy cells from leukemia cells.</text>
-<rect x="608" y="94" width="546" height="194" fill="#292723" rx="14" stroke="#403C36"/>
-<text x="629" y="134" font-family="Georgia, serif" font-size="26" fill="#EFEAE3" >BSM option pricing</text>
-<text x="629" y="168" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >Change the inputs to the</text>
-<text x="629" y="197" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >Black–Scholes–Merton model and see how</text>
-<text x="629" y="226" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >European call and put prices shift across a</text>
-<text x="629" y="255" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >heatmap.</text>
-<rect x="46" y="304" width="546" height="136" fill="#292723" rx="14" stroke="#403C36"/>
-<text x="67" y="344" font-family="Georgia, serif" font-size="26" fill="#EFEAE3" >Miraki</text>
-<text x="67" y="378" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >I designed a way for students to find</text>
-<text x="67" y="407" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >projects by skill, subject and institution.</text>
-<rect x="608" y="304" width="546" height="136" fill="#292723" rx="14" stroke="#403C36"/>
-<text x="629" y="344" font-family="Georgia, serif" font-size="26" fill="#EFEAE3" >Genesis 5.0</text>
-<text x="629" y="378" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >I developed the visual identity for IEEE</text>
-<text x="629" y="407" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >MUJ’s technology festival.</text>
-<rect x="46" y="456" width="546" height="165" fill="#292723" rx="14" stroke="#403C36"/>
-<text x="67" y="496" font-family="Georgia, serif" font-size="26" fill="#EFEAE3" >Hackerzstreet 3.0</text>
-<text x="67" y="530" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >I designed the graphics for a 24-hour hybrid</text>
-<text x="67" y="559" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >hackathon at IEEE CS MUJ.</text>
-<rect x="608" y="456" width="546" height="165" fill="#292723" rx="14" stroke="#403C36"/>
-<text x="629" y="496" font-family="Georgia, serif" font-size="26" fill="#EFEAE3" >Custom GitLab MCP</text>
-<text x="629" y="530" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >I build tools that connect AI agents to</text>
-<text x="629" y="559" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >GitLab workflows through the Model Context</text>
-<text x="629" y="588" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >Protocol.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1002" viewBox="0 0 1200 1002"><style>
+@media (prefers-reduced-motion:no-preference){
+.pulse{animation:glow 4s ease-in-out infinite}
+.float{animation:bob 4s ease-in-out infinite}
+.blink{transform-origin:0 12px;animation:blink 6s infinite}
+.glide{animation:glide 3s ease-in-out infinite}
+.orbit{transform-box:fill-box;transform-origin:center;animation:spin 20s linear infinite}
+.track{animation:scroll 34s linear infinite}
+.back{animation:scroll 43s linear infinite reverse}
+.travel{animation:travel 8s ease-in-out infinite}
+.beacon{animation:beacon 2s ease-out infinite}
+.bounce{animation:lift 7s ease-in-out infinite}
+.flow{animation:flow 9s linear infinite}
+.meter{transform-box:fill-box;transform-origin:left;animation:meter 7s ease-in-out infinite}
+}
+@keyframes glow{50%{opacity:.25}}
+@keyframes bob{50%{transform:translateY(-8px)}}
+@keyframes blink{0%,92%,96%,100%{transform:scaleY(1)}94%{transform:scaleY(.08)}}
+@keyframes glide{50%{transform:translate(4px,-4px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes scroll{to{transform:translateX(-1440px)}}
+@keyframes travel{0%{transform:translateY(var(--distance));opacity:0}5%,93%{opacity:1}100%{transform:translateY(0);opacity:0}}
+@keyframes beacon{0%{r:7px;opacity:.8}100%{r:22px;opacity:0}}
+@keyframes lift{0%,16%,100%{transform:translateY(0)}8%{transform:translateY(-6px)}}
+@keyframes flow{to{stroke-dashoffset:-144}}
+@keyframes meter{0%,100%{transform:scaleX(.12)}35%,75%{transform:scaleX(1)}}
+</style><rect width="1200" height="1002" rx="18" fill="#1e1e1e"/><g transform="translate(46 32)"><g class="bounce" style="animation-delay:-0s"><svg width="34" height="34" viewBox="0 0 24 24"><g fill="none" stroke="#FF6468" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" />
+  <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" />
+  <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" /></g></svg></g></g>
+<text x="96" y="61" font-family="Georgia, serif" font-size="36" fill="#F7F7F7" >Selected projects</text>
+<rect x="46" y="94" width="546" height="256" fill="#282828" rx="15" />
+<rect x="64" y="111" width="510" height="65" fill="#1e1e1e" rx="12" />
+<path d="M110 143 C196 143 171 122 319.0 122 S437 143 528 143" stroke="#FF6468" stroke-width="2" fill="none" stroke-dasharray="8 4" class="flow"/>
+<circle cx="319.0" cy="122" r="5" fill="#FF6468" />
+<path d="M110 143 C196 143 171 143 319.0 143 S437 143 528 143" stroke="#FF6468" stroke-width="2" fill="none" stroke-dasharray="8 4" class="flow"/>
+<circle cx="319.0" cy="143" r="5" fill="#FF6468" />
+<path d="M110 143 C196 143 171 164 319.0 164 S437 143 528 143" stroke="#FF6468" stroke-width="2" fill="none" stroke-dasharray="8 4" class="flow"/>
+<circle cx="319.0" cy="164" r="5" fill="#FF6468" />
+<g transform="translate(75 128)"><g class="" style="animation-delay:-0s"><svg width="30" height="30" viewBox="0 0 24 24"><g fill="none" stroke="#FF6468" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="16" y="16" width="6" height="6" rx="1" />
+  <rect x="2" y="16" width="6" height="6" rx="1" />
+  <rect x="9" y="2" width="6" height="6" rx="1" />
+  <path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3" />
+  <path d="M12 12V8" /></g></svg></g></g>
+<g transform="translate(532 128)"><g class="" style="animation-delay:-0s"><svg width="30" height="30" viewBox="0 0 24 24"><g fill="none" stroke="#FF6468" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" />
+  <path d="m16 9-5.5 5.5L8 12" /></g></svg></g></g>
+<text x="67" y="211" font-family="Georgia, serif" font-size="28" fill="#F7F7F7" >Veritas</text>
+<text x="67" y="241" font-family="Arial, sans-serif" font-size="19" fill="#FF6468" font-weight="bold">Hybrid retrieval</text>
+<text x="67" y="275" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >Three critics check each answer against the</text>
+<text x="67" y="304" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >search results. A fourth agent makes the</text>
+<text x="67" y="333" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >final call.</text>
+<rect x="608" y="94" width="546" height="256" fill="#282828" rx="15" />
+<rect x="626" y="111" width="510" height="65" fill="#1e1e1e" rx="12" />
+<rect x="645.0" y="126" width="22" height="35" fill="#FF555B" rx="6" class="bounce" style="animation-delay:-3.15s"/>
+<rect x="701.5" y="126" width="22" height="35" fill="#404040" rx="6" class="bounce" style="animation-delay:-2.8s"/>
+<rect x="758.0" y="126" width="22" height="35" fill="#404040" rx="6" class="bounce" style="animation-delay:-2.4499999999999997s"/>
+<rect x="814.5" y="126" width="22" height="35" fill="#FF555B" rx="6" class="bounce" style="animation-delay:-2.0999999999999996s"/>
+<rect x="927.5" y="126" width="22" height="35" fill="#404040" rx="6" class="bounce" style="animation-delay:-1.4s"/>
+<rect x="984.0" y="126" width="22" height="35" fill="#FF555B" rx="6" class="bounce" style="animation-delay:-1.0499999999999998s"/>
+<rect x="1040.5" y="126" width="22" height="35" fill="#404040" rx="6" class="bounce" style="animation-delay:-0.7s"/>
+<rect x="1097.0" y="126" width="22" height="35" fill="#404040" rx="6" class="bounce" style="animation-delay:-0.35s"/>
+<g transform="translate(862.0 124)"><g class="float" style="animation-delay:-0s"><svg width="38" height="38" viewBox="0 0 24 24"><g fill="none" stroke="#FF555B" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+  <path d="m9 12 2 2 4-4" /></g></svg></g></g>
+<text x="629" y="211" font-family="Georgia, serif" font-size="28" fill="#F7F7F7" >LLMOps Guardrails</text>
+<text x="629" y="241" font-family="Arial, sans-serif" font-size="19" fill="#FF555B" font-weight="bold">LLM security</text>
+<text x="629" y="275" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >A gateway checks prompts for personal data</text>
+<text x="629" y="304" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >and injection attempts before they reach a</text>
+<text x="629" y="333" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >model.</text>
+<rect x="46" y="366" width="546" height="256" fill="#282828" rx="15" />
+<rect x="64" y="383" width="510" height="65" fill="#1e1e1e" rx="12" />
+<rect x="80.0" y="407" width="7" height="30" fill="#FF6468" rx="3" class="bounce" style="animation-delay:-4.95s"/>
+<rect x="94.6875" y="399" width="7" height="38" fill="#FF8787" rx="3" class="bounce" style="animation-delay:-4.8s"/>
+<rect x="109.375" y="428" width="7" height="9" fill="#FF8787" rx="3" class="bounce" style="animation-delay:-4.6499999999999995s"/>
+<rect x="124.0625" y="416" width="7" height="21" fill="#FF8787" rx="3" class="bounce" style="animation-delay:-4.5s"/>
+<rect x="138.75" y="402" width="7" height="35" fill="#FF6468" rx="3" class="bounce" style="animation-delay:-4.35s"/>
+<rect x="153.4375" y="425" width="7" height="12" fill="#FF8787" rx="3" class="bounce" style="animation-delay:-4.2s"/>
+<rect x="168.125" y="407" width="7" height="30" fill="#FF8787" rx="3" class="bounce" style="animation-delay:-4.05s"/>
+<rect x="182.8125" y="426" width="7" height="11" fill="#FF8787" rx="3" class="bounce" style="animation-delay:-3.9s"/>
+<rect x="197.5" y="404" width="7" height="33" fill="#FF6468" rx="3" class="bounce" style="animation-delay:-3.75s"/>
+<rect x="212.1875" y="419" width="7" height="18" fill="#FF8787" rx="3" class="bounce" style="animation-delay:-3.5999999999999996s"/>
+<rect x="226.875" y="393" width="7" height="44" fill="#FF8787" rx="3" class="bounce" style="animation-delay:-3.4499999999999997s"/>
+<rect x="241.5625" y="404" width="7" height="33" fill="#FF8787" rx="3" class="bounce" style="animation-delay:-3.3s"/>
+<rect x="256.25" y="413" width="7" height="24" fill="#FF6468" rx="3" class="bounce" style="animation-delay:-3.15s"/>
+<rect x="270.9375" y="420" width="7" height="17" fill="#FF8787" rx="3" class="bounce" style="animation-delay:-3.0s"/>
+<rect x="285.625" y="425" width="7" height="12" fill="#FF8787" rx="3" class="bounce" style="animation-delay:-2.85s"/>
+<rect x="300.3125" y="428" width="7" height="9" fill="#FF8787" rx="3" class="bounce" style="animation-delay:-2.6999999999999997s"/>
+<rect x="315.0" y="429" width="7" height="8" fill="#FF6468" rx="3" class="bounce" style="animation-delay:-2.55s"/>
+<rect x="329.6875" y="428" width="7" height="9" fill="#FF8787" rx="3" class="bounce" style="animation-delay:-2.4s"/>
+<rect x="344.375" y="425" width="7" height="12" fill="#FF8787" rx="3" class="bounce" style="animation-delay:-2.25s"/>
+<rect x="359.0625" y="420" width="7" height="17" fill="#FF8787" rx="3" class="bounce" style="animation-delay:-2.1s"/>
+<rect x="373.75" y="413" width="7" height="24" fill="#FF6468" rx="3" class="bounce" style="animation-delay:-1.95s"/>
+<rect x="388.4375" y="404" width="7" height="33" fill="#FF8787" rx="3" class="bounce" style="animation-delay:-1.7999999999999998s"/>
+<rect x="403.125" y="393" width="7" height="44" fill="#FF8787" rx="3" class="bounce" style="animation-delay:-1.65s"/>
+<rect x="417.8125" y="419" width="7" height="18" fill="#FF8787" rx="3" class="bounce" style="animation-delay:-1.5s"/>
+<rect x="432.5" y="404" width="7" height="33" fill="#FF6468" rx="3" class="bounce" style="animation-delay:-1.3499999999999999s"/>
+<rect x="447.1875" y="426" width="7" height="11" fill="#FF8787" rx="3" class="bounce" style="animation-delay:-1.2s"/>
+<rect x="461.875" y="407" width="7" height="30" fill="#FF8787" rx="3" class="bounce" style="animation-delay:-1.05s"/>
+<rect x="476.5625" y="425" width="7" height="12" fill="#FF8787" rx="3" class="bounce" style="animation-delay:-0.8999999999999999s"/>
+<rect x="491.25" y="402" width="7" height="35" fill="#FF6468" rx="3" class="bounce" style="animation-delay:-0.75s"/>
+<rect x="505.9375" y="416" width="7" height="21" fill="#FF8787" rx="3" class="bounce" style="animation-delay:-0.6s"/>
+<rect x="520.625" y="428" width="7" height="9" fill="#FF8787" rx="3" class="bounce" style="animation-delay:-0.44999999999999996s"/>
+<rect x="535.3125" y="399" width="7" height="38" fill="#FF8787" rx="3" class="bounce" style="animation-delay:-0.3s"/>
+<rect x="550.0" y="407" width="7" height="30" fill="#FF6468" rx="3" class="bounce" style="animation-delay:-0.15s"/>
+<text x="67" y="483" font-family="Georgia, serif" font-size="28" fill="#F7F7F7" >SLM Clinical Safety</text>
+<text x="67" y="513" font-family="Arial, sans-serif" font-size="19" fill="#FF8787" font-weight="bold">ICAIN 2026</text>
+<text x="67" y="547" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >I tested how quantization changes rural</text>
+<text x="67" y="576" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >triage answers across three small language</text>
+<text x="67" y="605" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >models.</text>
+<rect x="608" y="366" width="546" height="256" fill="#282828" rx="15" />
+<rect x="626" y="383" width="510" height="65" fill="#1e1e1e" rx="12" />
+<path d="M672 415 C758 415 733 394 881.0 394 S999 415 1090 415" stroke="#FF6468" stroke-width="2" fill="none" stroke-dasharray="8 4" class="flow"/>
+<circle cx="881.0" cy="394" r="5" fill="#FF6468" />
+<path d="M672 415 C758 415 733 415 881.0 415 S999 415 1090 415" stroke="#FF6468" stroke-width="2" fill="none" stroke-dasharray="8 4" class="flow"/>
+<circle cx="881.0" cy="415" r="5" fill="#FF6468" />
+<path d="M672 415 C758 415 733 436 881.0 436 S999 415 1090 415" stroke="#FF6468" stroke-width="2" fill="none" stroke-dasharray="8 4" class="flow"/>
+<circle cx="881.0" cy="436" r="5" fill="#FF6468" />
+<g transform="translate(637 400)"><g class="" style="animation-delay:-0s"><svg width="30" height="30" viewBox="0 0 24 24"><g fill="none" stroke="#FF6468" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6a9 9 0 0 0-9 9V3" />
+  <circle cx="18" cy="6" r="3" />
+  <circle cx="6" cy="18" r="3" /></g></svg></g></g>
+<g transform="translate(1094 400)"><g class="" style="animation-delay:-0s"><svg width="30" height="30" viewBox="0 0 24 24"><g fill="none" stroke="#FF6468" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19h8" />
+  <path d="m4 17 6-6-6-6" /></g></svg></g></g>
+<text x="629" y="483" font-family="Georgia, serif" font-size="28" fill="#F7F7F7" >GitLab MCP Server</text>
+<text x="629" y="513" font-family="Arial, sans-serif" font-size="19" fill="#FF6468" font-weight="bold">Developer tools</text>
+<text x="629" y="547" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >218 tools across 20 toolsets, with on-demand</text>
+<text x="629" y="576" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >loading and three safety tiers.</text>
+<rect x="46" y="638" width="546" height="256" fill="#282828" rx="15" />
+<rect x="64" y="655" width="510" height="65" fill="#1e1e1e" rx="12" />
+<rect x="80.0" y="664.4285714285714" width="7" height="44.57142857142857" fill="#FF6468" rx="3" class="bounce" style="animation-delay:-4.95s"/>
+<rect x="94.6875" y="668.8571428571429" width="7" height="40.142857142857146" fill="#FF555B" rx="3" class="bounce" style="animation-delay:-4.8s"/>
+<rect x="109.375" y="673.0" width="7" height="36.0" fill="#FF555B" rx="3" class="bounce" style="animation-delay:-4.6499999999999995s"/>
+<rect x="124.0625" y="676.8571428571429" width="7" height="32.14285714285714" fill="#FF555B" rx="3" class="bounce" style="animation-delay:-4.5s"/>
+<rect x="138.75" y="680.4285714285714" width="7" height="28.571428571428573" fill="#FF6468" rx="3" class="bounce" style="animation-delay:-4.35s"/>
+<rect x="153.4375" y="683.7142857142857" width="7" height="25.285714285714285" fill="#FF555B" rx="3" class="bounce" style="animation-delay:-4.2s"/>
+<rect x="168.125" y="686.7142857142857" width="7" height="22.285714285714285" fill="#FF555B" rx="3" class="bounce" style="animation-delay:-4.05s"/>
+<rect x="182.8125" y="689.4285714285714" width="7" height="19.57142857142857" fill="#FF555B" rx="3" class="bounce" style="animation-delay:-3.9s"/>
+<rect x="197.5" y="691.8571428571429" width="7" height="17.142857142857142" fill="#FF6468" rx="3" class="bounce" style="animation-delay:-3.75s"/>
+<rect x="212.1875" y="694.0" width="7" height="15.0" fill="#FF555B" rx="3" class="bounce" style="animation-delay:-3.5999999999999996s"/>
+<rect x="226.875" y="695.8571428571429" width="7" height="13.142857142857142" fill="#FF555B" rx="3" class="bounce" style="animation-delay:-3.4499999999999997s"/>
+<rect x="241.5625" y="697.4285714285714" width="7" height="11.571428571428571" fill="#FF555B" rx="3" class="bounce" style="animation-delay:-3.3s"/>
+<rect x="256.25" y="698.7142857142857" width="7" height="10.285714285714285" fill="#FF6468" rx="3" class="bounce" style="animation-delay:-3.15s"/>
+<rect x="270.9375" y="699.7142857142857" width="7" height="9.285714285714286" fill="#FF555B" rx="3" class="bounce" style="animation-delay:-3.0s"/>
+<rect x="285.625" y="700.4285714285714" width="7" height="8.571428571428571" fill="#FF555B" rx="3" class="bounce" style="animation-delay:-2.85s"/>
+<rect x="300.3125" y="700.8571428571429" width="7" height="8.142857142857142" fill="#FF555B" rx="3" class="bounce" style="animation-delay:-2.6999999999999997s"/>
+<rect x="315.0" y="701.0" width="7" height="8.0" fill="#FF6468" rx="3" class="bounce" style="animation-delay:-2.55s"/>
+<rect x="329.6875" y="700.8571428571429" width="7" height="8.142857142857142" fill="#FF555B" rx="3" class="bounce" style="animation-delay:-2.4s"/>
+<rect x="344.375" y="700.4285714285714" width="7" height="8.571428571428571" fill="#FF555B" rx="3" class="bounce" style="animation-delay:-2.25s"/>
+<rect x="359.0625" y="699.7142857142857" width="7" height="9.285714285714286" fill="#FF555B" rx="3" class="bounce" style="animation-delay:-2.1s"/>
+<rect x="373.75" y="698.7142857142857" width="7" height="10.285714285714285" fill="#FF6468" rx="3" class="bounce" style="animation-delay:-1.95s"/>
+<rect x="388.4375" y="697.4285714285714" width="7" height="11.571428571428571" fill="#FF555B" rx="3" class="bounce" style="animation-delay:-1.7999999999999998s"/>
+<rect x="403.125" y="695.8571428571429" width="7" height="13.142857142857142" fill="#FF555B" rx="3" class="bounce" style="animation-delay:-1.65s"/>
+<rect x="417.8125" y="694.0" width="7" height="15.0" fill="#FF555B" rx="3" class="bounce" style="animation-delay:-1.5s"/>
+<rect x="432.5" y="691.8571428571429" width="7" height="17.142857142857142" fill="#FF6468" rx="3" class="bounce" style="animation-delay:-1.3499999999999999s"/>
+<rect x="447.1875" y="689.4285714285714" width="7" height="19.57142857142857" fill="#FF555B" rx="3" class="bounce" style="animation-delay:-1.2s"/>
+<rect x="461.875" y="686.7142857142857" width="7" height="22.285714285714285" fill="#FF555B" rx="3" class="bounce" style="animation-delay:-1.05s"/>
+<rect x="476.5625" y="683.7142857142857" width="7" height="25.285714285714285" fill="#FF555B" rx="3" class="bounce" style="animation-delay:-0.8999999999999999s"/>
+<rect x="491.25" y="680.4285714285714" width="7" height="28.571428571428573" fill="#FF6468" rx="3" class="bounce" style="animation-delay:-0.75s"/>
+<rect x="505.9375" y="676.8571428571429" width="7" height="32.14285714285714" fill="#FF555B" rx="3" class="bounce" style="animation-delay:-0.6s"/>
+<rect x="520.625" y="673.0" width="7" height="36.0" fill="#FF555B" rx="3" class="bounce" style="animation-delay:-0.44999999999999996s"/>
+<rect x="535.3125" y="668.8571428571429" width="7" height="40.142857142857146" fill="#FF555B" rx="3" class="bounce" style="animation-delay:-0.3s"/>
+<rect x="550.0" y="664.4285714285714" width="7" height="44.57142857142857" fill="#FF6468" rx="3" class="bounce" style="animation-delay:-0.15s"/>
+<text x="67" y="755" font-family="Georgia, serif" font-size="28" fill="#F7F7F7" >Neural Vol Surface</text>
+<text x="67" y="785" font-family="Arial, sans-serif" font-size="19" fill="#FF555B" font-weight="bold">Quantitative finance</text>
+<text x="67" y="819" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >A neural network forecasts how option</text>
+<text x="67" y="848" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >volatility varies with strike price and time</text>
+<text x="67" y="877" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >to expiry.</text>
+<rect x="608" y="638" width="546" height="256" fill="#282828" rx="15" />
+<rect x="626" y="655" width="510" height="65" fill="#1e1e1e" rx="12" />
+<rect x="645.0" y="670" width="22" height="35" fill="#FF8787" rx="6" class="bounce" style="animation-delay:-3.15s"/>
+<rect x="701.5" y="670" width="22" height="35" fill="#404040" rx="6" class="bounce" style="animation-delay:-2.8s"/>
+<rect x="758.0" y="670" width="22" height="35" fill="#404040" rx="6" class="bounce" style="animation-delay:-2.4499999999999997s"/>
+<rect x="814.5" y="670" width="22" height="35" fill="#FF8787" rx="6" class="bounce" style="animation-delay:-2.0999999999999996s"/>
+<rect x="927.5" y="670" width="22" height="35" fill="#404040" rx="6" class="bounce" style="animation-delay:-1.4s"/>
+<rect x="984.0" y="670" width="22" height="35" fill="#FF8787" rx="6" class="bounce" style="animation-delay:-1.0499999999999998s"/>
+<rect x="1040.5" y="670" width="22" height="35" fill="#404040" rx="6" class="bounce" style="animation-delay:-0.7s"/>
+<rect x="1097.0" y="670" width="22" height="35" fill="#404040" rx="6" class="bounce" style="animation-delay:-0.35s"/>
+<g transform="translate(862.0 668)"><g class="float" style="animation-delay:-0s"><svg width="38" height="38" viewBox="0 0 24 24"><g fill="none" stroke="#FF8787" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m18 13-.654-4.736a4 4 0 0 0-2.756-3.266l-9.163-2.9a2 2 0 0 0-2.017.493l-.82.819a2 2 0 0 0-.492 2.017l2.9 9.163a4 4 0 0 0 3.266 2.756L13 18" />
+  <path d="M18.648 12.352a1.205 1.205 0 0 1 1.704 0l1.296 1.296a1.205 1.205 0 0 1 0 1.704l-6.296 6.296a1.205 1.205 0 0 1-1.704 0l-1.296-1.296a1.205 1.205 0 0 1 0-1.704z" />
+  <path d="m3 3 6.586 6.586" />
+  <circle cx="11" cy="11" r="2" /></g></svg></g></g>
+<text x="629" y="755" font-family="Georgia, serif" font-size="28" fill="#F7F7F7" >Miraki</text>
+<text x="629" y="785" font-family="Arial, sans-serif" font-size="19" fill="#FF8787" font-weight="bold">Product design</text>
+<text x="629" y="819" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >I designed a way for students to find</text>
+<text x="629" y="848" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >projects by skill, subject and institution.</text>
+<rect x="46" y="910" width="1108" height="62" fill="#FF6468" rx="31" />
+<g transform="translate(71 926)"><g class="" style="animation-delay:-0s"><svg width="30" height="30" viewBox="0 0 24 24"><g fill="none" stroke="#1e1e1e" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3v18" />
+  <rect width="12" height="18" x="6" y="3" rx="2" />
+  <path d="M22 3v18" /></g></svg></g></g>
+<text x="600.0" y="950" font-family="Arial, sans-serif" font-size="25" fill="#1e1e1e" text-anchor="middle" font-weight="bold">Browse all 22 projects</text>
+<g transform="translate(1099 926)"><g class="glide" style="animation-delay:-0s"><svg width="30" height="30" viewBox="0 0 24 24"><g fill="none" stroke="#1e1e1e" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10" />
+  <path d="M7 17 17 7" /></g></svg></g></g></svg>

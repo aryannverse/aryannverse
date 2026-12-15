@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="178" height="52" viewBox="0 0 178 52"><style>
+@media (prefers-reduced-motion:no-preference){
+.pulse{animation:glow 4s ease-in-out infinite}
+.float{animation:bob 4s ease-in-out infinite}
+.blink{transform-origin:0 12px;animation:blink 6s infinite}
+.glide{animation:glide 3s ease-in-out infinite}
+.orbit{transform-box:fill-box;transform-origin:center;animation:spin 20s linear infinite}
+.track{animation:scroll 34s linear infinite}
+.back{animation:scroll 43s linear infinite reverse}
+.travel{animation:travel 8s ease-in-out infinite}
+.beacon{animation:beacon 2s ease-out infinite}
+.bounce{animation:lift 7s ease-in-out infinite}
+.flow{animation:flow 9s linear infinite}
+.meter{transform-box:fill-box;transform-origin:left;animation:meter 7s ease-in-out infinite}
+}
+@keyframes glow{50%{opacity:.25}}
+@keyframes bob{50%{transform:translateY(-8px)}}
+@keyframes blink{0%,92%,96%,100%{transform:scaleY(1)}94%{transform:scaleY(.08)}}
+@keyframes glide{50%{transform:translate(4px,-4px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes scroll{to{transform:translateX(-1440px)}}
+@keyframes travel{0%{transform:translateY(var(--distance));opacity:0}5%,93%{opacity:1}100%{transform:translateY(0);opacity:0}}
+@keyframes beacon{0%{r:7px;opacity:.8}100%{r:22px;opacity:0}}
+@keyframes lift{0%,16%,100%{transform:translateY(0)}8%{transform:translateY(-6px)}}
+@keyframes flow{to{stroke-dashoffset:-144}}
+@keyframes meter{0%,100%{transform:scaleX(.12)}35%,75%{transform:scaleX(1)}}
+</style><rect x="1" y="1" width="176" height="50" fill="#1e1e1e" rx="25" stroke="#FF555B"/><g transform="translate(17 15)"><g class="bounce" style="animation-delay:-0s"><svg width="22" height="22" viewBox="0 0 24 24"><g fill="none" stroke="#FF6468" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+  <rect x="2" y="4" width="20" height="16" rx="2" /></g></svg></g></g><text x="86" y="32" font-family="Arial, sans-serif" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Email</text><g transform="translate(142 17)"><g class="glide" style="animation-delay:-0s"><svg width="18" height="18" viewBox="0 0 24 24"><g fill="none" stroke="#FF6468" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10" />
+  <path d="M7 17 17 7" /></g></svg></g></g></svg>

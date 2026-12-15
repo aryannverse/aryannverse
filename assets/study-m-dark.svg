@@ -1,22 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="540" height="834" viewBox="0 0 540 834"><rect width="540" height="834" rx="18" fill="#1E1C19"/><rect x="26" y="36" width="6" height="32" fill="#9DB5FF" rx="3" />
-<text x="46" y="63" font-family="Georgia, serif" font-size="34" fill="#EFEAE3" >Education &amp; recognition</text>
-<rect x="26" y="94" width="488" height="194" fill="#292723" rx="14" stroke="#403C36"/>
-<text x="47" y="134" font-family="Georgia, serif" font-size="26" fill="#EFEAE3" >Manipal University Jaipur</text>
-<text x="47" y="168" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >Computer Science, AI &amp; ML  ·  Class of</text>
-<text x="47" y="197" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >2027. CGPA 8.93. Dean’s List three</text>
-<text x="47" y="226" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >times in 2024 and 2025. Student</text>
-<text x="47" y="255" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >Excellence Award, Feb 2025.</text>
-<rect x="26" y="304" width="488" height="165" fill="#292723" rx="14" stroke="#403C36"/>
-<text x="47" y="344" font-family="Georgia, serif" font-size="26" fill="#EFEAE3" >Cloud, databases &amp; agile</text>
-<text x="47" y="378" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >AWS Cloud Foundations, Oracle Database</text>
-<text x="47" y="407" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >Foundations and Agile with Atlassian</text>
-<text x="47" y="436" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >Jira on Coursera.</text>
-<rect x="26" y="485" width="488" height="165" fill="#292723" rx="14" stroke="#403C36"/>
-<text x="47" y="525" font-family="Georgia, serif" font-size="26" fill="#EFEAE3" >NPTEL</text>
-<text x="47" y="559" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >Introduction to Python, Machine</text>
-<text x="47" y="588" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >Learning, Design &amp; Analysis of</text>
-<text x="47" y="617" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >Algorithms, Deep Learning.</text>
-<rect x="26" y="666" width="488" height="136" fill="#292723" rx="14" stroke="#403C36"/>
-<text x="47" y="706" font-family="Georgia, serif" font-size="26" fill="#EFEAE3" >Cisco Networking Academy</text>
-<text x="47" y="740" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >CCNA, Networking, Modern AI</text>
-<text x="47" y="769" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >Fundamentals and Python.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="949" viewBox="0 0 540 949"><style>
+@media (prefers-reduced-motion:no-preference){
+.pulse{animation:glow 4s ease-in-out infinite}
+.float{animation:bob 4s ease-in-out infinite}
+.blink{transform-origin:0 12px;animation:blink 6s infinite}
+.glide{animation:glide 3s ease-in-out infinite}
+.orbit{transform-box:fill-box;transform-origin:center;animation:spin 20s linear infinite}
+.track{animation:scroll 34s linear infinite}
+.back{animation:scroll 43s linear infinite reverse}
+.travel{animation:travel 8s ease-in-out infinite}
+.beacon{animation:beacon 2s ease-out infinite}
+.bounce{animation:lift 7s ease-in-out infinite}
+.flow{animation:flow 9s linear infinite}
+.meter{transform-box:fill-box;transform-origin:left;animation:meter 7s ease-in-out infinite}
+}
+@keyframes glow{50%{opacity:.25}}
+@keyframes bob{50%{transform:translateY(-8px)}}
+@keyframes blink{0%,92%,96%,100%{transform:scaleY(1)}94%{transform:scaleY(.08)}}
+@keyframes glide{50%{transform:translate(4px,-4px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes scroll{to{transform:translateX(-1440px)}}
+@keyframes travel{0%{transform:translateY(var(--distance));opacity:0}5%,93%{opacity:1}100%{transform:translateY(0);opacity:0}}
+@keyframes beacon{0%{r:7px;opacity:.8}100%{r:22px;opacity:0}}
+@keyframes lift{0%,16%,100%{transform:translateY(0)}8%{transform:translateY(-6px)}}
+@keyframes flow{to{stroke-dashoffset:-144}}
+@keyframes meter{0%,100%{transform:scaleX(.12)}35%,75%{transform:scaleX(1)}}
+</style><rect width="540" height="949" rx="18" fill="#1e1e1e"/><g transform="translate(26 32)"><g class="bounce" style="animation-delay:-0s"><svg width="34" height="34" viewBox="0 0 24 24"><g fill="none" stroke="#FF6468" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" />
+  <path d="M22 10v6" />
+  <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" /></g></svg></g></g>
+<text x="76" y="61" font-family="Georgia, serif" font-size="32" fill="#F7F7F7" >Education &amp; recognition</text>
+<rect x="26" y="94" width="488" height="172" fill="#282828" rx="14" stroke="#404040"/>
+<g transform="translate(47 114)"><g class="bounce" style="animation-delay:-0s"><svg width="31" height="31" viewBox="0 0 24 24"><g fill="none" stroke="#FF6468" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M10 18v-7" />
+  <path d="M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z" />
+  <path d="M14 18v-7" />
+  <path d="M18 18v-7" />
+  <path d="M3 22h18" />
+  <path d="M6 18v-7" /></g></svg></g></g>
+<text x="91" y="139" font-family="Georgia, serif" font-size="26" fill="#F7F7F7" >Manipal University Jaipur</text>
+<text x="47" y="175" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >Computer Science, AI &amp; ML  ·  Class of</text>
+<text x="47" y="204" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >2027. CGPA 8.93. Three Dean’s List</text>
+<text x="47" y="233" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >honors and two SCSE Excellence Awards.</text>
+<rect x="26" y="282" width="488" height="230" fill="#282828" rx="14" stroke="#404040"/>
+<g transform="translate(47 302)"><g class="bounce" style="animation-delay:-1s"><svg width="31" height="31" viewBox="0 0 24 24"><g fill="none" stroke="#FF555B" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526" />
+  <circle cx="12" cy="8" r="6" /></g></svg></g></g>
+<text x="91" y="327" font-family="Georgia, serif" font-size="26" fill="#F7F7F7" >Research &amp; patents</text>
+<text x="47" y="363" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >Paper accepted at ICAIN 2026 on</text>
+<text x="47" y="392" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >clinical safety in small models. Patent</text>
+<text x="47" y="421" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >filed for Indian Sign Language</text>
+<text x="47" y="450" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >translation using LiDAR and a CNN-</text>
+<text x="47" y="479" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >Transformer.</text>
+<rect x="26" y="528" width="488" height="201" fill="#282828" rx="14" stroke="#404040"/>
+<g transform="translate(47 548)"><g class="bounce" style="animation-delay:-2s"><svg width="31" height="31" viewBox="0 0 24 24"><g fill="none" stroke="#FF8787" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v16" />
+  <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /></g></svg></g></g>
+<text x="91" y="573" font-family="Georgia, serif" font-size="26" fill="#F7F7F7" >NPTEL &amp; Coursera</text>
+<text x="47" y="609" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >Introduction to Python, Machine</text>
+<text x="47" y="638" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >Learning, Design &amp; Analysis of</text>
+<text x="47" y="667" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >Algorithms, Deep Learning and Agile</text>
+<text x="47" y="696" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >with Atlassian Jira.</text>
+<rect x="26" y="745" width="488" height="172" fill="#282828" rx="14" stroke="#404040"/>
+<g transform="translate(47 765)"><g class="bounce" style="animation-delay:-3s"><svg width="31" height="31" viewBox="0 0 24 24"><g fill="none" stroke="#FF6468" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" />
+  <path d="m16 9-5.5 5.5L8 12" /></g></svg></g></g>
+<text x="91" y="790" font-family="Georgia, serif" font-size="26" fill="#F7F7F7" >Cloud &amp; networking</text>
+<text x="47" y="826" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >AWS Cloud Foundations, Oracle Database</text>
+<text x="47" y="855" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >Foundations and Cisco courses in CCNA,</text>
+<text x="47" y="884" font-family="Arial, sans-serif" font-size="21" fill="#C8C8C8" >networking, modern AI and Python.</text></svg>

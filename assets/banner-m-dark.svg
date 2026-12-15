@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="275" viewBox="0 0 540 275"><style>
+@media (prefers-reduced-motion:no-preference){
+.pulse{animation:glow 4s ease-in-out infinite}
+.float{animation:bob 4s ease-in-out infinite}
+.blink{transform-origin:0 12px;animation:blink 6s infinite}
+.glide{animation:glide 3s ease-in-out infinite}
+.orbit{transform-box:fill-box;transform-origin:center;animation:spin 20s linear infinite}
+.track{animation:scroll 34s linear infinite}
+.back{animation:scroll 43s linear infinite reverse}
+.travel{animation:travel 8s ease-in-out infinite}
+.beacon{animation:beacon 2s ease-out infinite}
+.bounce{animation:lift 7s ease-in-out infinite}
+.flow{animation:flow 9s linear infinite}
+.meter{transform-box:fill-box;transform-origin:left;animation:meter 7s ease-in-out infinite}
+}
+@keyframes glow{50%{opacity:.25}}
+@keyframes bob{50%{transform:translateY(-8px)}}
+@keyframes blink{0%,92%,96%,100%{transform:scaleY(1)}94%{transform:scaleY(.08)}}
+@keyframes glide{50%{transform:translate(4px,-4px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes scroll{to{transform:translateX(-1440px)}}
+@keyframes travel{0%{transform:translateY(var(--distance));opacity:0}5%,93%{opacity:1}100%{transform:translateY(0);opacity:0}}
+@keyframes beacon{0%{r:7px;opacity:.8}100%{r:22px;opacity:0}}
+@keyframes lift{0%,16%,100%{transform:translateY(0)}8%{transform:translateY(-6px)}}
+@keyframes flow{to{stroke-dashoffset:-144}}
+@keyframes meter{0%,100%{transform:scaleX(.12)}35%,75%{transform:scaleX(1)}}
+</style><rect width="540" height="275" rx="18" fill="#1e1e1e"/><text x="26" y="55" font-family="Georgia, serif" font-size="36" fill="#F7F7F7" >Explore my portfolio</text>
+<text x="26" y="88" font-family="Arial, sans-serif" font-size="19" fill="#C8C8C8" >22 projects   /   48 photos   /   playlists</text>
+<rect x="26" y="107" width="351" height="49" fill="#FF6468" rx="25" />
+<g transform="translate(44 118)"><g class="bounce" style="animation-delay:-0s"><svg width="26" height="26" viewBox="0 0 24 24"><g fill="none" stroke="#1e1e1e" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" />
+  <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+  <path d="M2 12h20" /></g></svg></g></g>
+<text x="83" y="139" font-family="Arial, sans-serif" font-size="21" fill="#1e1e1e" font-weight="bold">aryannverse.vercel.app</text>
+<g transform="translate(326 119)"><g class="glide" style="animation-delay:-0s"><svg width="26" height="26" viewBox="0 0 24 24"><g fill="none" stroke="#1e1e1e" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10" />
+  <path d="M7 17 17 7" /></g></svg></g></g>
+<rect x="0" y="163" width="540" height="51" fill="#282828" rx="0" />
+<g class="track">
+<g transform="translate(24 176)"><g class="" style="animation-delay:-0s"><svg width="25" height="25" viewBox="0 0 24 24"><g fill="none" stroke="#FF6468" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 13h4" />
+  <path d="M12 18h6a2 2 0 0 1 2 2v1" />
+  <path d="M12 8h8" />
+  <path d="M12 9a4.17 4.17 0 0 1-3 4" />
+  <path d="M16 8V5a2 2 0 0 1 2-2" />
+  <path d="M6 18a4 4 0 0 1-2-7.465" />
+  <path d="M6.004 5.125a4 4 0 0 0-2.526 5.77" />
+  <path d="M6.294 6.294A3 3 0 1 1 12 5v13a4 4 0 1 1-7.967-.518" />
+  <circle cx="16" cy="13" r=".5" fill="#FF6468" />
+  <circle cx="18" cy="3" r=".5" fill="#FF6468" />
+  <circle cx="20" cy="21" r=".5" fill="#FF6468" />
+  <circle cx="20" cy="8" r=".5" fill="#FF6468" /></g></svg></g></g>
+<text x="65" y="197" font-family="Georgia, serif" font-size="23" fill="#F7F7F7" >AI systems</text>
+<g transform="translate(264 176)"><g class="" style="animation-delay:-0s"><svg width="25" height="25" viewBox="0 0 24 24"><g fill="none" stroke="#FF555B" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3" />
+  <path d="M3 5v14a9 3 0 0 0 18 0V5" />
+  <path d="M3 12a9 3 0 0 0 18 0" /></g></svg></g></g>
+<text x="305" y="197" font-family="Georgia, serif" font-size="23" fill="#F7F7F7" >Data science</text>
+<g transform="translate(504 176)"><g class="" style="animation-delay:-0s"><svg width="25" height="25" viewBox="0 0 24 24"><g fill="none" stroke="#FF8787" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m18 13-.654-4.736a4 4 0 0 0-2.756-3.266l-9.163-2.9a2 2 0 0 0-2.017.493l-.82.819a2 2 0 0 0-.492 2.017l2.9 9.163a4 4 0 0 0 3.266 2.756L13 18" />
+  <path d="M18.648 12.352a1.205 1.205 0 0 1 1.704 0l1.296 1.296a1.205 1.205 0 0 1 0 1.704l-6.296 6.296a1.205 1.205 0 0 1-1.704 0l-1.296-1.296a1.205 1.205 0 0 1 0-1.704z" />
+  <path d="m3 3 6.586 6.586" />
+  <circle cx="11" cy="11" r="2" /></g></svg></g></g>
+<text x="545" y="197" font-family="Georgia, serif" font-size="23" fill="#F7F7F7" >UI / UX</text>
+<g transform="translate(744 176)"><g class="" style="animation-delay:-0s"><svg width="25" height="25" viewBox="0 0 24 24"><g fill="none" stroke="#FF6468" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="16" y="16" width="6" height="6" rx="1" />
+  <rect x="2" y="16" width="6" height="6" rx="1" />
+  <rect x="9" y="2" width="6" height="6" rx="1" />
+  <path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3" />
+  <path d="M12 12V8" /></g></svg></g></g>
+<text x="785" y="197" font-family="Georgia, serif" font-size="23" fill="#F7F7F7" >Agents</text>
+<g transform="translate(984 176)"><g class="" style="animation-delay:-0s"><svg width="25" height="25" viewBox="0 0 24 24"><g fill="none" stroke="#FF555B" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2" />
+  <path d="M6.453 15h11.094" />
+  <path d="M8.5 2h7" /></g></svg></g></g>
+<text x="1025" y="197" font-family="Georgia, serif" font-size="23" fill="#F7F7F7" >Research</text>
+<g transform="translate(1224 176)"><g class="" style="animation-delay:-0s"><svg width="25" height="25" viewBox="0 0 24 24"><g fill="none" stroke="#FF8787" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z" />
+  <circle cx="12" cy="13" r="3" /></g></svg></g></g>
+<text x="1265" y="197" font-family="Georgia, serif" font-size="23" fill="#F7F7F7" >Photography</text>
+<g transform="translate(1464 176)"><g class="" style="animation-delay:-0s"><svg width="25" height="25" viewBox="0 0 24 24"><g fill="none" stroke="#FF6468" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 13h4" />
+  <path d="M12 18h6a2 2 0 0 1 2 2v1" />
+  <path d="M12 8h8" />
+  <path d="M12 9a4.17 4.17 0 0 1-3 4" />
+  <path d="M16 8V5a2 2 0 0 1 2-2" />
+  <path d="M6 18a4 4 0 0 1-2-7.465" />
+  <path d="M6.004 5.125a4 4 0 0 0-2.526 5.77" />
+  <path d="M6.294 6.294A3 3 0 1 1 12 5v13a4 4 0 1 1-7.967-.518" />
+  <circle cx="16" cy="13" r=".5" fill="#FF6468" />
+  <circle cx="18" cy="3" r=".5" fill="#FF6468" />
+  <circle cx="20" cy="21" r=".5" fill="#FF6468" />
+  <circle cx="20" cy="8" r=".5" fill="#FF6468" /></g></svg></g></g>
+<text x="1505" y="197" font-family="Georgia, serif" font-size="23" fill="#F7F7F7" >AI systems</text>
+<g transform="translate(1704 176)"><g class="" style="animation-delay:-0s"><svg width="25" height="25" viewBox="0 0 24 24"><g fill="none" stroke="#FF555B" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3" />
+  <path d="M3 5v14a9 3 0 0 0 18 0V5" />
+  <path d="M3 12a9 3 0 0 0 18 0" /></g></svg></g></g>
+<text x="1745" y="197" font-family="Georgia, serif" font-size="23" fill="#F7F7F7" >Data science</text>
+<g transform="translate(1944 176)"><g class="" style="animation-delay:-0s"><svg width="25" height="25" viewBox="0 0 24 24"><g fill="none" stroke="#FF8787" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m18 13-.654-4.736a4 4 0 0 0-2.756-3.266l-9.163-2.9a2 2 0 0 0-2.017.493l-.82.819a2 2 0 0 0-.492 2.017l2.9 9.163a4 4 0 0 0 3.266 2.756L13 18" />
+  <path d="M18.648 12.352a1.205 1.205 0 0 1 1.704 0l1.296 1.296a1.205 1.205 0 0 1 0 1.704l-6.296 6.296a1.205 1.205 0 0 1-1.704 0l-1.296-1.296a1.205 1.205 0 0 1 0-1.704z" />
+  <path d="m3 3 6.586 6.586" />
+  <circle cx="11" cy="11" r="2" /></g></svg></g></g>
+<text x="1985" y="197" font-family="Georgia, serif" font-size="23" fill="#F7F7F7" >UI / UX</text>
+<g transform="translate(2184 176)"><g class="" style="animation-delay:-0s"><svg width="25" height="25" viewBox="0 0 24 24"><g fill="none" stroke="#FF6468" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="16" y="16" width="6" height="6" rx="1" />
+  <rect x="2" y="16" width="6" height="6" rx="1" />
+  <rect x="9" y="2" width="6" height="6" rx="1" />
+  <path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3" />
+  <path d="M12 12V8" /></g></svg></g></g>
+<text x="2225" y="197" font-family="Georgia, serif" font-size="23" fill="#F7F7F7" >Agents</text>
+<g transform="translate(2424 176)"><g class="" style="animation-delay:-0s"><svg width="25" height="25" viewBox="0 0 24 24"><g fill="none" stroke="#FF555B" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2" />
+  <path d="M6.453 15h11.094" />
+  <path d="M8.5 2h7" /></g></svg></g></g>
+<text x="2465" y="197" font-family="Georgia, serif" font-size="23" fill="#F7F7F7" >Research</text>
+<g transform="translate(2664 176)"><g class="" style="animation-delay:-0s"><svg width="25" height="25" viewBox="0 0 24 24"><g fill="none" stroke="#FF8787" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z" />
+  <circle cx="12" cy="13" r="3" /></g></svg></g></g>
+<text x="2705" y="197" font-family="Georgia, serif" font-size="23" fill="#F7F7F7" >Photography</text>
+</g>
+<rect x="0" y="215" width="540" height="51" fill="#1e1e1e" rx="0" />
+<g class="back">
+<g transform="translate(24 228)"><g class="" style="animation-delay:-0s"><svg width="25" height="25" viewBox="0 0 24 24"><g fill="none" stroke="#FF6468" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19h8" />
+  <path d="m4 17 6-6-6-6" /></g></svg></g></g>
+<text x="65" y="249" font-family="Georgia, serif" font-size="23" fill="#F7F7F7" >Python</text>
+<g transform="translate(264 228)"><g class="" style="animation-delay:-0s"><svg width="25" height="25" viewBox="0 0 24 24"><g fill="none" stroke="#FF555B" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect width="8" height="8" x="3" y="3" rx="2" />
+  <path d="M7 11v4a2 2 0 0 0 2 2h4" />
+  <rect width="8" height="8" x="13" y="13" rx="2" /></g></svg></g></g>
+<text x="305" y="249" font-family="Georgia, serif" font-size="23" fill="#F7F7F7" >LangGraph</text>
+<g transform="translate(504 228)"><g class="" style="animation-delay:-0s"><svg width="25" height="25" viewBox="0 0 24 24"><g fill="none" stroke="#FF8787" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" />
+  <path d="M20 2v4" />
+  <path d="M22 4h-4" />
+  <circle cx="4" cy="20" r="2" /></g></svg></g></g>
+<text x="545" y="249" font-family="Georgia, serif" font-size="23" fill="#F7F7F7" >Gemini</text>
+<g transform="translate(744 228)"><g class="" style="animation-delay:-0s"><svg width="25" height="25" viewBox="0 0 24 24"><g fill="none" stroke="#FF6468" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" />
+  <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" />
+  <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" /></g></svg></g></g>
+<text x="785" y="249" font-family="Georgia, serif" font-size="23" fill="#F7F7F7" >PyTorch</text>
+<g transform="translate(984 228)"><g class="" style="animation-delay:-0s"><svg width="25" height="25" viewBox="0 0 24 24"><g fill="none" stroke="#FF555B" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M10 22V7a1 1 0 0 0-1-1H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5a1 1 0 0 0-1-1H2" />
+  <rect x="14" y="2" width="8" height="8" rx="1" /></g></svg></g></g>
+<text x="1025" y="249" font-family="Georgia, serif" font-size="23" fill="#F7F7F7" >Next.js</text>
+<g transform="translate(1224 228)"><g class="" style="animation-delay:-0s"><svg width="25" height="25" viewBox="0 0 24 24"><g fill="none" stroke="#FF8787" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m10.586 5.414-5.172 5.172" />
+  <path d="m18.586 13.414-5.172 5.172" />
+  <path d="M6 12h12" />
+  <circle cx="12" cy="20" r="2" />
+  <circle cx="12" cy="4" r="2" />
+  <circle cx="20" cy="12" r="2" />
+  <circle cx="4" cy="12" r="2" /></g></svg></g></g>
+<text x="1265" y="249" font-family="Georgia, serif" font-size="23" fill="#F7F7F7" >Figma</text>
+<g transform="translate(1464 228)"><g class="" style="animation-delay:-0s"><svg width="25" height="25" viewBox="0 0 24 24"><g fill="none" stroke="#FF6468" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19h8" />
+  <path d="m4 17 6-6-6-6" /></g></svg></g></g>
+<text x="1505" y="249" font-family="Georgia, serif" font-size="23" fill="#F7F7F7" >Python</text>
+<g transform="translate(1704 228)"><g class="" style="animation-delay:-0s"><svg width="25" height="25" viewBox="0 0 24 24"><g fill="none" stroke="#FF555B" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect width="8" height="8" x="3" y="3" rx="2" />
+  <path d="M7 11v4a2 2 0 0 0 2 2h4" />
+  <rect width="8" height="8" x="13" y="13" rx="2" /></g></svg></g></g>
+<text x="1745" y="249" font-family="Georgia, serif" font-size="23" fill="#F7F7F7" >LangGraph</text>
+<g transform="translate(1944 228)"><g class="" style="animation-delay:-0s"><svg width="25" height="25" viewBox="0 0 24 24"><g fill="none" stroke="#FF8787" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" />
+  <path d="M20 2v4" />
+  <path d="M22 4h-4" />
+  <circle cx="4" cy="20" r="2" /></g></svg></g></g>
+<text x="1985" y="249" font-family="Georgia, serif" font-size="23" fill="#F7F7F7" >Gemini</text>
+<g transform="translate(2184 228)"><g class="" style="animation-delay:-0s"><svg width="25" height="25" viewBox="0 0 24 24"><g fill="none" stroke="#FF6468" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" />
+  <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" />
+  <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" /></g></svg></g></g>
+<text x="2225" y="249" font-family="Georgia, serif" font-size="23" fill="#F7F7F7" >PyTorch</text>
+<g transform="translate(2424 228)"><g class="" style="animation-delay:-0s"><svg width="25" height="25" viewBox="0 0 24 24"><g fill="none" stroke="#FF555B" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M10 22V7a1 1 0 0 0-1-1H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5a1 1 0 0 0-1-1H2" />
+  <rect x="14" y="2" width="8" height="8" rx="1" /></g></svg></g></g>
+<text x="2465" y="249" font-family="Georgia, serif" font-size="23" fill="#F7F7F7" >Next.js</text>
+<g transform="translate(2664 228)"><g class="" style="animation-delay:-0s"><svg width="25" height="25" viewBox="0 0 24 24"><g fill="none" stroke="#FF8787" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m10.586 5.414-5.172 5.172" />
+  <path d="m18.586 13.414-5.172 5.172" />
+  <path d="M6 12h12" />
+  <circle cx="12" cy="20" r="2" />
+  <circle cx="12" cy="4" r="2" />
+  <circle cx="20" cy="12" r="2" />
+  <circle cx="4" cy="12" r="2" /></g></svg></g></g>
+<text x="2705" y="249" font-family="Georgia, serif" font-size="23" fill="#F7F7F7" >Figma</text>
+</g></svg>

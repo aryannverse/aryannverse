@@ -1,13 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="540" height="501" viewBox="0 0 540 501"><rect width="540" height="501" rx="18" fill="#1E1C19"/><rect x="26" y="36" width="6" height="32" fill="#9DB5FF" rx="3" />
-<text x="46" y="63" font-family="Georgia, serif" font-size="34" fill="#EFEAE3" >Let’s work together</text>
-<rect x="26" y="94" width="488" height="165" fill="#292723" rx="14" stroke="#403C36"/>
-<text x="47" y="134" font-family="Georgia, serif" font-size="26" fill="#EFEAE3" >Open to roles worldwide</text>
-<text x="47" y="168" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >I’m looking for software engineering,</text>
-<text x="47" y="197" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >ML engineering and data analyst roles.</text>
-<text x="47" y="226" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >Reach me at aryannverse@gmail.com.</text>
-<rect x="26" y="275" width="488" height="194" fill="#292723" rx="14" stroke="#403C36"/>
-<text x="47" y="315" font-family="Georgia, serif" font-size="26" fill="#EFEAE3" >Beyond the code</text>
-<text x="47" y="349" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >I also shoot photos and design visual</text>
-<text x="47" y="378" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >identities. My portfolio has my photos.</text>
-<text x="47" y="407" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >My Figma files still have names like</text>
-<text x="47" y="436" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >final_final_v3_REAL.fig.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="298" viewBox="0 0 540 298"><style>
+@media (prefers-reduced-motion:no-preference){
+.pulse{animation:glow 4s ease-in-out infinite}
+.float{animation:bob 4s ease-in-out infinite}
+.blink{transform-origin:0 12px;animation:blink 6s infinite}
+.glide{animation:glide 3s ease-in-out infinite}
+.orbit{transform-box:fill-box;transform-origin:center;animation:spin 20s linear infinite}
+.track{animation:scroll 34s linear infinite}
+.back{animation:scroll 43s linear infinite reverse}
+.travel{animation:travel 8s ease-in-out infinite}
+.beacon{animation:beacon 2s ease-out infinite}
+.bounce{animation:lift 7s ease-in-out infinite}
+.flow{animation:flow 9s linear infinite}
+.meter{transform-box:fill-box;transform-origin:left;animation:meter 7s ease-in-out infinite}
+}
+@keyframes glow{50%{opacity:.25}}
+@keyframes bob{50%{transform:translateY(-8px)}}
+@keyframes blink{0%,92%,96%,100%{transform:scaleY(1)}94%{transform:scaleY(.08)}}
+@keyframes glide{50%{transform:translate(4px,-4px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes scroll{to{transform:translateX(-1440px)}}
+@keyframes travel{0%{transform:translateY(var(--distance));opacity:0}5%,93%{opacity:1}100%{transform:translateY(0);opacity:0}}
+@keyframes beacon{0%{r:7px;opacity:.8}100%{r:22px;opacity:0}}
+@keyframes lift{0%,16%,100%{transform:translateY(0)}8%{transform:translateY(-6px)}}
+@keyframes flow{to{stroke-dashoffset:-144}}
+@keyframes meter{0%,100%{transform:scaleX(.12)}35%,75%{transform:scaleX(1)}}
+</style><rect width="540" height="298" rx="18" fill="#1e1e1e"/><g transform="translate(26 32)"><g class="bounce" style="animation-delay:-0s"><svg width="34" height="34" viewBox="0 0 24 24"><g fill="none" stroke="#FF6468" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+  <rect x="2" y="4" width="20" height="16" rx="2" /></g></svg></g></g>
+<text x="76" y="61" font-family="Georgia, serif" font-size="32" fill="#F7F7F7" >Let’s work together</text>
+<text x="26" y="110" font-family="Arial, sans-serif" font-size="23" fill="#C8C8C8" >I’m open to ML, data science and</text>
+<text x="26" y="141" font-family="Arial, sans-serif" font-size="23" fill="#C8C8C8" >product roles worldwide, as well as</text>
+<text x="26" y="172" font-family="Arial, sans-serif" font-size="23" fill="#C8C8C8" >freelance design projects.</text>
+<rect x="26" y="209" width="363" height="55" fill="#FF6468" rx="28" />
+<text x="50" y="244" font-family="Arial, sans-serif" font-size="22" fill="#1e1e1e" font-weight="bold">aryannverse@gmail.com</text>
+<g transform="translate(334 223)"><g class="glide" style="animation-delay:-0s"><svg width="28" height="28" viewBox="0 0 24 24"><g fill="none" stroke="#1e1e1e" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10" />
+  <path d="M7 17 17 7" /></g></svg></g></g></svg>
