@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="653" viewBox="0 0 540 653"><rect width="540" height="653" rx="18" fill="#1E1C19"/><rect x="26" y="36" width="6" height="32" fill="#9DB5FF" rx="3" />
+<text x="46" y="63" font-family="Georgia, serif" font-size="34" fill="#EFEAE3" >How I work</text>
+<rect x="26" y="94" width="488" height="165" fill="#292723" rx="14" stroke="#403C36"/>
+<text x="47" y="134" font-family="Georgia, serif" font-size="26" fill="#EFEAE3" >01   Explore</text>
+<text x="47" y="168" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >I use Python and SQL to check data</text>
+<text x="47" y="197" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >quality, find patterns and decide which</text>
+<text x="47" y="226" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >features to test.</text>
+<rect x="26" y="275" width="488" height="165" fill="#292723" rx="14" stroke="#403C36"/>
+<text x="47" y="315" font-family="Georgia, serif" font-size="26" fill="#EFEAE3" >02   Model</text>
+<text x="47" y="349" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >I train and evaluate models, from CNNs</text>
+<text x="47" y="378" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >for cell images to language tools like</text>
+<text x="47" y="407" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >Bhasha Sahayak.</text>
+<rect x="26" y="456" width="488" height="165" fill="#292723" rx="14" stroke="#403C36"/>
+<text x="47" y="496" font-family="Georgia, serif" font-size="26" fill="#EFEAE3" >03   Design</text>
+<text x="47" y="530" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >I sketch workflows in Figma and use</text>
+<text x="47" y="559" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >Streamlit to let people test a model</text>
+<text x="47" y="588" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >with their own inputs.</text></svg>

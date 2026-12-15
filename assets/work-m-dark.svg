@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="1196" viewBox="0 0 540 1196"><rect width="540" height="1196" rx="18" fill="#1E1C19"/><rect x="26" y="36" width="6" height="32" fill="#9DB5FF" rx="3" />
+<text x="46" y="63" font-family="Georgia, serif" font-size="34" fill="#EFEAE3" >Selected work</text>
+<rect x="26" y="94" width="488" height="194" fill="#292723" rx="14" stroke="#403C36"/>
+<text x="47" y="134" font-family="Georgia, serif" font-size="26" fill="#EFEAE3" >Leukemia detection</text>
+<text x="47" y="168" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >I trained an EfficientNetB3 classifier</text>
+<text x="47" y="197" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >on C-NMC microscopy images to</text>
+<text x="47" y="226" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >distinguish healthy cells from leukemia</text>
+<text x="47" y="255" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >cells.</text>
+<rect x="26" y="304" width="488" height="194" fill="#292723" rx="14" stroke="#403C36"/>
+<text x="47" y="344" font-family="Georgia, serif" font-size="26" fill="#EFEAE3" >BSM option pricing</text>
+<text x="47" y="378" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >Change the inputs to the</text>
+<text x="47" y="407" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >Black–Scholes–Merton model and see how</text>
+<text x="47" y="436" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >European call and put prices shift</text>
+<text x="47" y="465" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >across a heatmap.</text>
+<rect x="26" y="514" width="488" height="165" fill="#292723" rx="14" stroke="#403C36"/>
+<text x="47" y="554" font-family="Georgia, serif" font-size="26" fill="#EFEAE3" >Miraki</text>
+<text x="47" y="588" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >I designed a way for students to find</text>
+<text x="47" y="617" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >projects by skill, subject and</text>
+<text x="47" y="646" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >institution.</text>
+<rect x="26" y="695" width="488" height="136" fill="#292723" rx="14" stroke="#403C36"/>
+<text x="47" y="735" font-family="Georgia, serif" font-size="26" fill="#EFEAE3" >Genesis 5.0</text>
+<text x="47" y="769" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >I developed the visual identity for</text>
+<text x="47" y="798" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >IEEE MUJ’s technology festival.</text>
+<rect x="26" y="847" width="488" height="136" fill="#292723" rx="14" stroke="#403C36"/>
+<text x="47" y="887" font-family="Georgia, serif" font-size="26" fill="#EFEAE3" >Hackerzstreet 3.0</text>
+<text x="47" y="921" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >I designed the graphics for a 24-hour</text>
+<text x="47" y="950" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >hybrid hackathon at IEEE CS MUJ.</text>
+<rect x="26" y="999" width="488" height="165" fill="#292723" rx="14" stroke="#403C36"/>
+<text x="47" y="1039" font-family="Georgia, serif" font-size="26" fill="#EFEAE3" >Custom GitLab MCP</text>
+<text x="47" y="1073" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >I build tools that connect AI agents to</text>
+<text x="47" y="1102" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >GitLab workflows through the Model</text>
+<text x="47" y="1131" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >Context Protocol.</text></svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="653" viewBox="0 0 540 653"><rect width="540" height="653" rx="18" fill="#1E1C19"/><rect x="26" y="36" width="6" height="32" fill="#9DB5FF" rx="3" />
+<text x="46" y="63" font-family="Georgia, serif" font-size="34" fill="#EFEAE3" >Current focus</text>
+<rect x="26" y="94" width="488" height="165" fill="#292723" rx="14" stroke="#403C36"/>
+<text x="47" y="134" font-family="Georgia, serif" font-size="26" fill="#EFEAE3" >Building</text>
+<text x="47" y="168" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >AI applications, log analysis</text>
+<text x="47" y="197" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >platforms, developer tools and brand</text>
+<text x="47" y="226" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >identities.</text>
+<rect x="26" y="275" width="488" height="165" fill="#292723" rx="14" stroke="#403C36"/>
+<text x="47" y="315" font-family="Georgia, serif" font-size="26" fill="#EFEAE3" >Learning</text>
+<text x="47" y="349" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >Backend architecture, distributed</text>
+<text x="47" y="378" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >systems, system design, Nexus and CI/CD</text>
+<text x="47" y="407" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >pipelines.</text>
+<rect x="26" y="456" width="488" height="165" fill="#292723" rx="14" stroke="#403C36"/>
+<text x="47" y="496" font-family="Georgia, serif" font-size="26" fill="#EFEAE3" >Exploring</text>
+<text x="47" y="530" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >Retrieval-augmented generation with</text>
+<text x="47" y="559" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >large language models and event-driven</text>
+<text x="47" y="588" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >systems.</text></svg>

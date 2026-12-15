@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320"><rect width="1200" height="320" rx="18" fill="#1E1C19"/><rect x="46" y="36" width="6" height="32" fill="#9DB5FF" rx="3" />
+<text x="66" y="63" font-family="Georgia, serif" font-size="34" fill="#EFEAE3" >Current focus</text>
+<rect x="46" y="94" width="358" height="194" fill="#292723" rx="14" stroke="#403C36"/>
+<text x="67" y="134" font-family="Georgia, serif" font-size="26" fill="#EFEAE3" >Building</text>
+<text x="67" y="168" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >AI applications, log</text>
+<text x="67" y="197" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >analysis platforms,</text>
+<text x="67" y="226" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >developer tools and brand</text>
+<text x="67" y="255" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >identities.</text>
+<rect x="420" y="94" width="358" height="194" fill="#292723" rx="14" stroke="#403C36"/>
+<text x="441" y="134" font-family="Georgia, serif" font-size="26" fill="#EFEAE3" >Learning</text>
+<text x="441" y="168" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >Backend architecture,</text>
+<text x="441" y="197" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >distributed systems, system</text>
+<text x="441" y="226" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >design, Nexus and CI/CD</text>
+<text x="441" y="255" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >pipelines.</text>
+<rect x="794" y="94" width="358" height="194" fill="#292723" rx="14" stroke="#403C36"/>
+<text x="815" y="134" font-family="Georgia, serif" font-size="26" fill="#EFEAE3" >Exploring</text>
+<text x="815" y="168" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >Retrieval-augmented</text>
+<text x="815" y="197" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >generation with large</text>
+<text x="815" y="226" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >language models and event-</text>
+<text x="815" y="255" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >driven systems.</text></svg>

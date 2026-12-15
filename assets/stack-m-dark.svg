@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="1384" viewBox="0 0 540 1384"><rect width="540" height="1384" rx="18" fill="#1E1C19"/><rect x="26" y="36" width="6" height="32" fill="#9DB5FF" rx="3" />
+<text x="46" y="63" font-family="Georgia, serif" font-size="34" fill="#EFEAE3" >Technologies &amp; tools</text>
+<rect x="26" y="94" width="488" height="136" fill="#292723" rx="14" stroke="#403C36"/>
+<text x="47" y="134" font-family="Georgia, serif" font-size="26" fill="#EFEAE3" >Languages</text>
+<text x="47" y="168" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >Python, SQL, C, C++, JavaScript,</text>
+<text x="47" y="197" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >TypeScript, HTML, CSS</text>
+<rect x="26" y="246" width="488" height="136" fill="#292723" rx="14" stroke="#403C36"/>
+<text x="47" y="286" font-family="Georgia, serif" font-size="26" fill="#EFEAE3" >Machine learning</text>
+<text x="47" y="320" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >TensorFlow, Keras, PyTorch, scikit-</text>
+<text x="47" y="349" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >learn, XGBoost, CNNs, model evaluation</text>
+<rect x="26" y="398" width="488" height="136" fill="#292723" rx="14" stroke="#403C36"/>
+<text x="47" y="438" font-family="Georgia, serif" font-size="26" fill="#EFEAE3" >Data &amp; deployment</text>
+<text x="47" y="472" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >pandas, NumPy, Matplotlib, Seaborn,</text>
+<text x="47" y="501" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >Streamlit, Azure ML and Foundry (basic)</text>
+<rect x="26" y="550" width="488" height="165" fill="#292723" rx="14" stroke="#403C36"/>
+<text x="47" y="590" font-family="Georgia, serif" font-size="26" fill="#EFEAE3" >Language &amp; vision</text>
+<text x="47" y="624" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >Hugging Face Transformers, NLTK,</text>
+<text x="47" y="653" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >tokenization, OpenCV, LangChain,</text>
+<text x="47" y="682" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >LangGraph, MCP</text>
+<rect x="26" y="731" width="488" height="136" fill="#292723" rx="14" stroke="#403C36"/>
+<text x="47" y="771" font-family="Georgia, serif" font-size="26" fill="#EFEAE3" >Web &amp; databases</text>
+<text x="47" y="805" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >React, Next.js, Tailwind CSS,</text>
+<text x="47" y="834" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >Bootstrap, Express, MongoDB, MySQL</text>
+<rect x="26" y="883" width="488" height="136" fill="#292723" rx="14" stroke="#403C36"/>
+<text x="47" y="923" font-family="Georgia, serif" font-size="26" fill="#EFEAE3" >Design</text>
+<text x="47" y="957" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >Figma, Adobe XD, Photoshop,</text>
+<text x="47" y="986" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >Illustrator, Framer, Blender, Canva</text>
+<rect x="26" y="1035" width="488" height="165" fill="#292723" rx="14" stroke="#403C36"/>
+<text x="47" y="1075" font-family="Georgia, serif" font-size="26" fill="#EFEAE3" >Development &amp; IoT</text>
+<text x="47" y="1109" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >Git, GitHub, Linux, VS Code, PyCharm,</text>
+<text x="47" y="1138" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >WebStorm, IntelliJ IDEA, Jupyter,</text>
+<text x="47" y="1167" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >Colab, Arduino, Raspberry Pi</text>
+<rect x="26" y="1216" width="488" height="136" fill="#292723" rx="14" stroke="#403C36"/>
+<text x="47" y="1256" font-family="Georgia, serif" font-size="26" fill="#EFEAE3" >AI &amp; collaboration</text>
+<text x="47" y="1290" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >Gemini, Claude, Perplexity, Cursor,</text>
+<text x="47" y="1319" font-family="Arial, sans-serif" font-size="21" fill="#C4BBB0" >Discord, Notion, Jira</text></svg>
